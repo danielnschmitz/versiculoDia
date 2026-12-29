@@ -6,7 +6,7 @@ Página web leve, alegre e 100% otimizada para dispositivos móveis, ideal para 
 
 - **Data do aparelho:** lê a data e o horário local do celular do usuário (`new Date()`) para exibir a saudação (*Bom dia*, *Boa tarde*, *Boa noite*), a data formatada em português e o versículo correspondente ao dia.
 - **Versículos motivacionais e esperançosos:** coleção com **365 versículos** (um para cada dia do ano) selecionados em `verses.js`, acompanhados de tema e uma breve mensagem de encorajamento.
-- **Compartilhamento rápido:** usa o compartilhamento nativo do celular (`navigator.share`) com fallback automático para copiar para a área de transferência.
+- **Compartilhamento em imagem:** gera uma imagem PNG (`1080×1920`, formato Stories/Status) com todo o card e o versículo centralizados na zona segura (`1080×1080`), evitando cortes tanto em **Stories** quanto em **Posts do Instagram** e **WhatsApp**, usando o compartilhamento nativo (`navigator.share` com arquivo) ou download automático como fallback.
 
 ## Como publicar no GitHub Pages
 
