@@ -22,17 +22,20 @@
   let toastTimeout = null;
 
   /**
-   * Calcula um índice determinístico para o dia local do aparelho do usuário.
-   * Assim, o versículo muda à meia-noite no fuso horário do usuário e permanece
-   * o mesmo durante todo o dia.
+   * Calcula o índice do dia no ano (0 a 364) com base na data local do aparelho.
+   * Assim, cada dia do ano tem seu próprio versículo fixo e consistente.
+   * Em anos bissextos, o dia 366 (index 365) retorna suavemente ao início via módulo.
    */
-  function getLocalDayNumber(date) {
-    const utcMidnight = Date.UTC(
+  function getDayOfYearIndex(date) {
+    if (!verses.length) return 0;
+    const startOfYear = Date.UTC(date.getFullYear(), 0, 1);
+    const currentLocalAsUtc = Date.UTC(
       date.getFullYear(),
       date.getMonth(),
       date.getDate()
     );
-    return Math.floor(utcMidnight / 86400000);
+    const dayOfYear = Math.floor((currentLocalAsUtc - startOfYear) / 86400000);
+    return ((dayOfYear % verses.length) + verses.length) % verses.length;
   }
 
   function updateGreetingAndDate(now) {
@@ -158,8 +161,7 @@
     updateGreetingAndDate(now);
 
     if (verses.length > 0) {
-      const dayNumber = getLocalDayNumber(now);
-      todayVerseIndex = ((dayNumber % verses.length) + verses.length) % verses.length;
+      todayVerseIndex = getDayOfYearIndex(now);
       renderVerse(todayVerseIndex, true);
     }
   }
@@ -176,8 +178,7 @@
       updateGreetingAndDate(now);
 
       if (verses.length > 0) {
-        const dayNumber = getLocalDayNumber(now);
-        const newTodayIndex = ((dayNumber % verses.length) + verses.length) % verses.length;
+        const newTodayIndex = getDayOfYearIndex(now);
         if (newTodayIndex !== todayVerseIndex) {
           todayVerseIndex = newTodayIndex;
           renderVerse(todayVerseIndex, true);

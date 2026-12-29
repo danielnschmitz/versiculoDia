@@ -5,7 +5,7 @@ Página web leve, alegre e 100% otimizada para dispositivos móveis, ideal para 
 ## Como funciona
 
 - **Data do aparelho:** lê a data e o horário local do celular do usuário (`new Date()`) para exibir a saudação (*Bom dia*, *Boa tarde*, *Boa noite*), a data formatada em português e o versículo correspondente ao dia.
-- **Versículos motivacionais e esperançosos:** coleção com 72 versículos selecionados em `verses.js`, acompanhados de tema e uma breve mensagem de encorajamento.
+- **Versículos motivacionais e esperançosos:** coleção com **365 versículos** (um para cada dia do ano) selecionados em `verses.js`, acompanhados de tema e uma breve mensagem de encorajamento.
 - **Compartilhamento rápido:** usa o compartilhamento nativo do celular (`navigator.share`) com fallback automático para copiar para a área de transferência.
 
 ## Como publicar no GitHub Pages
