@@ -1,438 +1,399 @@
-// Coleção de versículos bíblicos bonitos, motivacionais e esperançosos.
-// Cada item possui: text (versículo), reference (livro, capítulo e versículo),
-// theme (tema curto) e note (breve mensagem amigável para o dia).
+// Coleção com 365 versículos bíblicos bonitos, motivacionais e esperançosos (1 para cada dia do ano).
+// Cada item possui: text, reference, theme e note.
 
 window.DAILY_VERSES = [
-  {
-    text: "Porque sou eu que conheço os planos que tenho para vocês, diz o Senhor, planos de fazê-los prosperar e não de causar dano, planos de dar a vocês esperança e um futuro.",
-    reference: "Jeremias 29:11",
-    theme: "Esperança",
-    note: "O amanhã está sendo cuidado com carinho. Siga com confiança!"
-  },
-  {
-    text: "Tudo posso naquele que me fortalece.",
-    reference: "Filipenses 4:13",
-    theme: "Força",
-    note: "Você tem mais força do que imagina para vencer os desafios de hoje."
-  },
-  {
-    text: "O Senhor é o meu pastor; de nada terei falta.",
-    reference: "Salmos 23:1",
-    theme: "Cuidado",
-    note: "Descanse o coração: você não está caminhando sozinho."
-  },
-  {
-    text: "Mas os que esperam no Senhor renovam as suas forças. Voam alto como águias; correm e não ficam exaustos, andam e não se cansam.",
-    reference: "Isaías 40:31",
-    theme: "Renovação",
-    note: "Respire fundo hoje. Novas forças estão chegando para você."
-  },
-  {
-    text: "Este é o dia que o Senhor fez; regozijemo-nos e alegremo-nos nele!",
-    reference: "Salmos 118:24",
-    theme: "Alegria",
-    note: "Cada novo dia é um presente único. Aproveite as pequenas alegrias!"
-  },
-  {
-    text: "Entregue o seu caminho ao Senhor; confie nele, e ele agirá.",
-    reference: "Salmos 37:5",
-    theme: "Confiança",
-    note: "Faça a sua parte com amor e deixe o restante nas mãos de Deus."
-  },
-  {
-    text: "Não fui eu que ordenei a você? Seja forte e corajoso! Não se apavore nem desanime, pois o Senhor, o seu Deus, estará com você por onde você andar.",
-    reference: "Josué 1:9",
-    theme: "Coragem",
-    note: "Dê o próximo passo com coragem; você está bem acompanhado."
-  },
-  {
-    text: "O choro pode durar uma noite, mas a alegria vem pela manhã.",
-    reference: "Salmos 30:5",
-    theme: "Recomeço",
-    note: "Os momentos difíceis passam, e a luz sempre volta a brilhar."
-  },
-  {
-    text: "Confie no Senhor de todo o seu coração e não se apoie em seu próprio entendimento.",
-    reference: "Provérbios 3:5",
-    theme: "Fé",
-    note: "Mesmo quando nem tudo faz sentido agora, há um propósito bonito."
-  },
-  {
-    text: "Deixo a paz a vocês; a minha paz dou a vocês. Não a dou como o mundo a dá. Não se perturbe o seu coração, nem tenham medo.",
-    reference: "João 14:27",
-    theme: "Paz",
-    note: "Que uma paz serena acalme os seus pensamentos hoje."
-  },
-  {
-    text: "Sabemos que Deus age em todas as coisas para o bem daqueles que o amam.",
-    reference: "Romanos 8:28",
-    theme: "Propósito",
-    note: "Até os desvios do caminho podem nos levar a lugares incríveis."
-  },
-  {
-    text: "Alegrem-se na esperança, sejam pacientes na tribulação, perseverem na oração.",
-    reference: "Romanos 12:12",
-    theme: "Esperança",
-    note: "Mantenha a esperança acesa: dias ainda melhores estão por vir."
-  },
-  {
-    text: "Lancem sobre ele toda a sua ansiedade, porque ele tem cuidado de vocês.",
-    reference: "1 Pedro 5:7",
-    theme: "Alívio",
-    note: "Você não precisa carregar o peso do mundo nos ombros hoje."
-  },
-  {
-    text: "O Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti e te conceda graça.",
-    reference: "Números 6:24-25",
-    theme: "Bênção",
-    note: "Que a luz e a bondade acompanhem cada passo do seu dia."
-  },
-  {
-    text: "A alegria do Senhor é a nossa força.",
-    reference: "Neemias 8:10",
-    theme: "Alegria",
-    note: "Um coração alegre transforma qualquer rotina em algo especial."
-  },
-  {
-    text: "Grandes coisas fez o Senhor por nós, e por isso estamos alegres.",
-    reference: "Salmos 126:3",
-    theme: "Gratidão",
-    note: "Lembre-se hoje de quantas coisas boas já aconteceram na sua vida."
-  },
-  {
-    text: "Por isso não desanimamos. Embora exteriormente estejamos a desgastar-nos, interiormente estamos sendo renovados dia após dia.",
-    reference: "2 Coríntios 4:16",
-    theme: "Ânimo",
-    note: "Cada amanhecer traz uma nova chance de se fortalecer por dentro."
-  },
-  {
-    text: "O Senhor é bom, um refúgio em tempos de angústia. Ele protege os que nele confiam.",
-    reference: "Naum 1:7",
-    theme: "Proteção",
-    note: "Você tem um abrigo seguro em qualquer estação da vida."
-  },
-  {
-    text: "Deem graças ao Senhor, porque ele é bom. O seu amor dura para sempre!",
-    reference: "Salmos 136:1",
-    theme: "Amor",
-    note: "O amor que te sustenta hoje nunca se esgota."
-  },
-  {
-    text: "Não se preocupem com coisa alguma, mas em tudo, pela oração e súplica, e com ação de graças, apresentem seus pedidos a Deus.",
-    reference: "Filipenses 4:6",
-    theme: "Serenidade",
-    note: "Troque a preocupação por gratidão e veja o dia ficar mais leve."
-  },
-  {
-    text: "A tua palavra é lâmpada que ilumina os meus passos e luz que clareia o meu caminho.",
-    reference: "Salmos 119:105",
-    theme: "Direção",
-    note: "Sempre haverá luz suficiente para o próximo passo."
-  },
-  {
-    text: "Porque onde estiver o seu tesouro, aí também estará o seu coração.",
-    reference: "Mateus 6:21",
-    theme: "Propósito",
-    note: "Invista seu tempo hoje no que realmente traz paz e significado."
-  },
-  {
-    text: "O coração alegre aformoseia o rosto.",
-    reference: "Provérbios 15:13",
-    theme: "Alegria",
-    note: "Um sorriso sincero tem o poder de iluminar o dia de quem passa por você."
-  },
-  {
-    text: "Bem-aventurados os pacificadores, pois serão chamados filhos de Deus.",
-    reference: "Mateus 5:9",
-    theme: "Paz",
-    note: "Espalhe gentileza e paz por onde passar hoje."
-  },
-  {
-    text: "Peçam, e lhes será dado; busquem, e encontrarão; batam, e a porta lhes será aberta.",
-    reference: "Mateus 7:7",
-    theme: "Oportunidade",
-    note: "Continue acreditando e buscando seus sonhos com fé."
-  },
-  {
-    text: "Não nos cansemos de fazer o bem, pois no tempo próprio colheremos, se não desanimarmos.",
-    reference: "Gálatas 6:9",
-    theme: "Perseverança",
-    note: "Toda semente de bondade que você planta dá frutos no tempo certo."
-  },
-  {
-    text: "O Senhor é a minha luz e a minha salvação; de quem terei medo?",
-    reference: "Salmos 27:1",
-    theme: "Coragem",
-    note: "Com luz no caminho, o medo perde espaço."
-  },
-  {
-    text: "Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.",
-    reference: "Mateus 11:28",
-    theme: "Descanso",
-    note: "Permita-se desacelerar e encontrar descanso para a mente."
-  },
-  {
-    text: "Ainda que eu ande pelo vale da sombra da morte, não temerei mal nenhum, porque tu estás comigo.",
-    reference: "Salmos 23:4",
-    theme: "Companhia",
-    note: "Mesmo nos dias nublados, você nunca está desamparado."
-  },
-  {
-    text: "Portanto, se alguém está em Cristo, é nova criação. As coisas antigas já passaram; eis que surgiram coisas novas!",
-    reference: "2 Coríntios 5:17",
-    theme: "Renovação",
-    note: "Hoje é um ótimo dia para abraçar um novo começo."
-  },
-  {
-    text: "Sejam bondosos e compassivos uns para com os outros, perdoando-se mutuamente.",
-    reference: "Efésios 4:32",
-    theme: "Bondade",
-    note: "A gentileza aquece o coração de quem dá e de quem recebe."
-  },
-  {
-    text: "O amor é paciente, o amor é bondoso. Não inveja, não se vangloria, não se orgulha.",
-    reference: "1 Coríntios 13:4",
-    theme: "Amor",
-    note: "Pratique o amor nas pequenas atitudes do dia a dia."
-  },
-  {
-    text: "Busquem, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas serão acrescentadas a vocês.",
-    reference: "Mateus 6:33",
-    theme: "Confiança",
-    note: "Quando o coração está em paz com o essencial, o resto se encaixa."
-  },
-  {
-    text: "Graças ao grande amor do Senhor é que não somos consumidos, pois as suas misericórdias são inesgotáveis. Renovam-se cada manhã!",
-    reference: "Lamentações 3:22-23",
-    theme: "Misericórdia",
-    note: "Cada manhã traz um estoque novo de graça e esperança."
-  },
-  {
-    text: "O Senhor firmará os passos do homem bom e se agradará do seu caminho.",
-    reference: "Salmos 37:23",
-    theme: "Direção",
-    note: "Seus passos estão sendo guiados com cuidado e firmeza."
-  },
-  {
-    text: "Porque o Senhor, o seu Deus, está no meio de você, poderoso para salvar. Ele se agradará de você com alegria; no seu amor a renovará.",
-    reference: "Sofonias 3:17",
-    theme: "Amor",
-    note: "Você é profundamente amado e valorizado."
-  },
-  {
-    text: "Tudo tem o seu tempo determinado, e há tempo para todo propósito debaixo do céu.",
-    reference: "Eclesiastes 3:1",
-    theme: "Sabedoria",
-    note: "Respeite o seu ritmo. Tudo floresce na estação certa."
-  },
-  {
-    text: "Façam tudo com amor.",
-    reference: "1 Coríntios 16:14",
-    theme: "Amor",
-    note: "Coloque amor no que você fizer hoje e o resultado será lindo."
-  },
-  {
-    text: "Que o Deus da esperança os encha de toda alegria e paz, por sua confiança nele, para que vocês transbordem de esperança.",
-    reference: "Romanos 15:13",
-    theme: "Esperança",
-    note: "Desejo que hoje seu coração transborde de paz e bons motivos para sorrir!"
-  },
-  {
-    text: "Em paz me deito e logo adormeço, pois só tu, Senhor, me fazes viver em segurança.",
-    reference: "Salmos 4:8",
-    theme: "Paz",
-    note: "A tranquilidade de estar em boas mãos vale mais que tudo."
-  },
-  {
-    text: "Pois Deus não nos deu espírito de covardia, mas de poder, de amor e de equilíbrio.",
-    reference: "2 Timóteo 1:7",
-    theme: "Coragem",
-    note: "Você carrega força, amor e sabedoria dentro de si."
-  },
-  {
-    text: "Os que semeiam com lágrimas, com cantos de alegria colherão.",
-    reference: "Salmos 126:5",
-    theme: "Colheita",
-    note: "Todo esforço feito com fé se transforma em alegria."
-  },
-  {
-    text: "Sede fortes e corajosos, todos vocês que esperam no Senhor!",
-    reference: "Salmos 31:24",
-    theme: "Ânimo",
-    note: "Mantenha a cabeça erguida: você é mais resiliente do que pensa."
-  },
-  {
-    text: "Acima de tudo, porém, revistam-se do amor, que é o elo perfeito.",
-    reference: "Colossenses 3:14",
-    theme: "Amor",
-    note: "O amor une, cura e torna qualquer dia melhor."
-  },
-  {
-    text: "O Senhor é a minha força e o meu escudo; nele o meu coração confia, e dele recebo ajuda.",
-    reference: "Salmos 28:7",
-    theme: "Força",
-    note: "Conte com uma força maior sempre que precisar de apoio."
-  },
-  {
-    text: "Deem graças em todas as circunstâncias, pois esta é a vontade de Deus para vocês.",
-    reference: "1 Tessalonicenses 5:18",
-    theme: "Gratidão",
-    note: "Agradecer abre os olhos para perceber as bênçãos escondidas no dia."
-  },
-  {
-    text: "Aquele que começou boa obra em vocês vai completá-la até o dia de Cristo Jesus.",
-    reference: "Filipenses 1:6",
-    theme: "Confiança",
-    note: "Sua história ainda tem capítulos maravilhosos pela frente."
-  },
-  {
-    text: "Como é bom render graças ao Senhor e cantar louvores ao teu nome, ó Altíssimo!",
-    reference: "Salmos 92:1",
-    theme: "Gratidão",
-    note: "Comece ou termine o dia celebrando a vida."
-  },
-  {
-    text: "A resposta calma desvia a fúria, mas a palavra ríspida desperta a ira.",
-    reference: "Provérbios 15:1",
-    theme: "Sabedoria",
-    note: "A doçura nas palavras abre portas e acalma corações."
-  },
-  {
-    text: "Vocês são a luz do mundo. Não se pode esconder uma cidade construída sobre um monte.",
-    reference: "Mateus 5:14",
-    theme: "Luz",
-    note: "Não tenha medo de brilhar e inspirar as pessoas ao seu redor."
-  },
-  {
-    text: "O Senhor guardará a sua saída e a sua entrada, desde agora e para sempre.",
-    reference: "Salmos 121:8",
-    theme: "Proteção",
-    note: "Por onde você for hoje, vá com tranquilidade e proteção."
-  },
-  {
-    text: "A esperança que se retarda deixa o coração doente, mas o anseio satisfeito é árvore de vida.",
-    reference: "Provérbios 13:12",
-    theme: "Esperança",
-    note: "Continue sonhando! Seus sonhos merecem cuidado e paciência."
-  },
-  {
-    text: "Pois para Deus nada é impossível.",
-    reference: "Lucas 1:37",
-    theme: "Fé",
-    note: "Nunca limite o que pode acontecer de bom na sua vida."
-  },
-  {
-    text: "Elevo os meus olhos para os montes: de onde me virá o socorro? O meu socorro vem do Senhor, que fez os céus e a terra.",
-    reference: "Salmos 121:1-2",
-    theme: "Ajuda",
-    note: "Olhe para o alto: sempre existe ajuda e saída."
-  },
-  {
-    text: "A bondade e a fidelidade jamais me abandonarão.",
-    reference: "Salmos 23:6",
-    theme: "Bênção",
-    note: "Coisas boas estão te perseguindo hoje. Receba com alegria!"
-  },
-  {
-    text: "Regozijem-se sempre no Senhor. Novamente direi: regozijem-se!",
-    reference: "Filipenses 4:4",
-    theme: "Alegria",
-    note: "Escolha a alegria como companhia para o dia de hoje."
-  },
-  {
-    text: "Se Deus é por nós, quem será contra nós?",
-    reference: "Romanos 8:31",
-    theme: "Confiança",
-    note: "Caminhe de cabeça erguida e coração tranquilo."
-  },
-  {
-    text: "O homem faz planos no seu coração, mas é o Senhor quem dirige os seus passos.",
-    reference: "Provérbios 16:9",
-    theme: "Direção",
-    note: "Planeje com entusiasmo e confie na melhor direção."
-  },
-  {
-    text: "Melhor é serem dois do que um, porque têm melhor paga do seu trabalho. Se um cair, o outro levanta o seu companheiro.",
-    reference: "Eclesiastes 4:9-10",
-    theme: "Amizade",
-    note: "Valorize hoje as pessoas queridas que caminham ao seu lado."
-  },
-  {
-    text: "A paz de Cristo seja o árbitro em seu coração.",
-    reference: "Colossenses 3:15",
-    theme: "Paz",
-    note: "Deixe a paz guiar suas decisões hoje."
-  },
-  {
-    text: "Sonda-me, ó Deus, e conhece o meu coração; guia-me pelo caminho eterno.",
-    reference: "Salmos 139:23-24",
-    theme: "Direção",
-    note: "Você é conhecido e guiado em cada detalhe."
-  },
-  {
-    text: "O Senhor é compassivo e misericordioso, mui paciente e cheio de amor.",
-    reference: "Salmos 103:8",
-    theme: "Amor",
-    note: "Seja também paciente e gentil consigo mesmo hoje."
-  },
-  {
-    text: "Cantem ao Senhor um cântico novo, pois ele tem feito maravilhas.",
-    reference: "Salmos 98:1",
-    theme: "Alegria",
-    note: "Coloque uma música boa e deixe a gratidão tomar conta do dia!"
-  },
-  {
-    text: "Ensina-nos a contar os nossos dias para que o nosso coração alcance sabedoria.",
-    reference: "Salmos 90:12",
-    theme: "Sabedoria",
-    note: "Cada dia é precioso. Viva o hoje com presença e leveza."
-  },
-  {
-    text: "Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum dos seus benefícios.",
-    reference: "Salmos 103:2",
-    theme: "Gratidão",
-    note: "Pense em três motivos para agradecer agora mesmo."
-  },
-  {
-    text: "E a paz de Deus, que excede todo o entendimento, guardará o coração e a mente de vocês.",
-    reference: "Filipenses 4:7",
-    theme: "Paz",
-    note: "Que a serenidade abrace sua mente e seu coração hoje."
-  },
-  {
-    text: "Não tema, pois estou com você; não tenha medo, pois sou o seu Deus. Eu o fortalecerei e o ajudarei; eu o segurarei com a minha mão direita vitoriosa.",
-    reference: "Isaías 41:10",
-    theme: "Amparo",
-    note: "Você está seguro e amparado em cada passo de hoje."
-  },
-  {
-    text: "O justo florescerá como a palmeira, crescerá como o cedro no Líbano.",
-    reference: "Salmos 92:12",
-    theme: "Crescimento",
-    note: "Mesmo devagar, você está crescendo e florescendo."
-  },
-  {
-    text: "Tudo o que é verdadeiro, tudo o que é nobre, tudo o que é admirável... nisso pensai.",
-    reference: "Filipenses 4:8",
-    theme: "Leveza",
-    note: "Alimente seus pensamentos com coisas boas e luminosas hoje."
-  },
-  {
-    text: "O Senhor cumprirá o seu propósito para comigo! O teu amor, Senhor, permanece para sempre.",
-    reference: "Salmos 138:8",
-    theme: "Propósito",
-    note: "Cada etapa da sua jornada tem valor."
-  },
-  {
-    text: "Assim brilhe a luz de vocês diante dos outros, para que vejam as suas boas obras.",
-    reference: "Mateus 5:16",
-    theme: "Luz",
-    note: "Um pequeno gesto de carinho pode mudar o dia de alguém."
-  },
-  {
-    text: "Espera no Senhor, anima-te, e ele fortalecerá o teu coração.",
-    reference: "Salmos 27:14",
-    theme: "Ânimo",
-    note: "Tenha bom ânimo! O seu coração está sendo fortalecido."
-  }
+  // 1 - 25
+  { text: "Porque sou eu que conheço os planos que tenho para vocês, diz o Senhor, planos de fazê-los prosperar e não de causar dano, planos de dar a vocês esperança e um futuro.", reference: "Jeremias 29:11", theme: "Esperança", note: "O amanhã está sendo cuidado com carinho. Siga com confiança!" },
+  { text: "Tudo posso naquele que me fortalece.", reference: "Filipenses 4:13", theme: "Força", note: "Você tem mais força do que imagina para vencer os desafios de hoje." },
+  { text: "O Senhor é o meu pastor; de nada terei falta.", reference: "Salmos 23:1", theme: "Cuidado", note: "Descanse o coração: você não está caminhando sozinho." },
+  { text: "Mas os que esperam no Senhor renovam as suas forças. Voam alto como águias; correm e não ficam exaustos, andam e não se cansam.", reference: "Isaías 40:31", theme: "Renovação", note: "Respire fundo hoje. Novas forças estão chegando para você." },
+  { text: "Este é o dia que o Senhor fez; regozijemo-nos e alegremo-nos nele!", reference: "Salmos 118:24", theme: "Alegria", note: "Cada novo dia é um presente único. Aproveite as pequenas alegrias!" },
+  { text: "Entregue o seu caminho ao Senhor; confie nele, e ele agirá.", reference: "Salmos 37:5", theme: "Confiança", note: "Faça a sua parte com amor e deixe o restante nas mãos de Deus." },
+  { text: "Não fui eu que ordenei a você? Seja forte e corajoso! Não se apavore nem desanime, pois o Senhor, o seu Deus, estará com você por onde você andar.", reference: "Josué 1:9", theme: "Coragem", note: "Dê o próximo passo com coragem; você está bem acompanhado." },
+  { text: "O choro pode durar uma noite, mas a alegria vem pela manhã.", reference: "Salmos 30:5", theme: "Recomeço", note: "Os momentos difíceis passam, e a luz sempre volta a brilhar." },
+  { text: "Confie no Senhor de todo o seu coração e não se apoie em seu próprio entendimento.", reference: "Provérbios 3:5", theme: "Fé", note: "Mesmo quando nem tudo faz sentido agora, há um propósito bonito." },
+  { text: "Deixo a paz a vocês; a minha paz dou a vocês. Não a dou como o mundo a dá. Não se perturbe o seu coração, nem tenham medo.", reference: "João 14:27", theme: "Paz", note: "Que uma paz serena acalme os seus pensamentos hoje." },
+  { text: "Sabemos que Deus age em todas as coisas para o bem daqueles que o amam.", reference: "Romanos 8:28", theme: "Propósito", note: "Até os desvios do caminho podem nos levar a lugares incríveis." },
+  { text: "Alegrem-se na esperança, sejam pacientes na tribulação, perseverem na oração.", reference: "Romanos 12:12", theme: "Esperança", note: "Mantenha a esperança acesa: dias ainda melhores estão por vir." },
+  { text: "Lancem sobre ele toda a sua ansiedade, porque ele tem cuidado de vocês.", reference: "1 Pedro 5:7", theme: "Alívio", note: "Você não precisa carregar o peso do mundo nos ombros hoje." },
+  { text: "O Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti e te conceda graça.", reference: "Números 6:24-25", theme: "Bênção", note: "Que a luz e a bondade acompanhem cada passo do seu dia." },
+  { text: "A alegria do Senhor é a nossa força.", reference: "Neemias 8:10", theme: "Alegria", note: "Um coração alegre transforma qualquer rotina em algo especial." },
+  { text: "Grandes coisas fez o Senhor por nós, e por isso estamos alegres.", reference: "Salmos 126:3", theme: "Gratidão", note: "Lembre-se hoje de quantas coisas boas já aconteceram na sua vida." },
+  { text: "Por isso não desanimamos. Embora exteriormente estejamos a desgastar-nos, interiormente estamos sendo renovados dia após dia.", reference: "2 Coríntios 4:16", theme: "Ânimo", note: "Cada amanhecer traz uma nova chance de se fortalecer por dentro." },
+  { text: "O Senhor é bom, um refúgio em tempos de angústia. Ele protege os que nele confiam.", reference: "Naum 1:7", theme: "Proteção", note: "Você tem um abrigo seguro em qualquer estação da vida." },
+  { text: "Deem graças ao Senhor, porque ele é bom. O seu amor dura para sempre!", reference: "Salmos 136:1", theme: "Amor", note: "O amor que te sustenta hoje nunca se esgota." },
+  { text: "Não se preocupem com coisa alguma, mas em tudo, pela oração e súplica, e com ação de graças, apresentem seus pedidos a Deus.", reference: "Filipenses 4:6", theme: "Serenidade", note: "Troque a preocupação por gratidão e veja o dia ficar mais leve." },
+  { text: "A tua palavra é lâmpada que ilumina os meus passos e luz que clareia o meu caminho.", reference: "Salmos 119:105", theme: "Direção", note: "Sempre haverá luz suficiente para o próximo passo." },
+  { text: "Porque onde estiver o seu tesouro, aí também estará o seu coração.", reference: "Mateus 6:21", theme: "Propósito", note: "Invista seu tempo hoje no que realmente traz paz e significado." },
+  { text: "O coração alegre aformoseia o rosto.", reference: "Provérbios 15:13", theme: "Alegria", note: "Um sorriso sincero tem o poder de iluminar o dia de quem passa por você." },
+  { text: "Bem-aventurados os pacificadores, pois serão chamados filhos de Deus.", reference: "Mateus 5:9", theme: "Paz", note: "Espalhe gentileza e paz por onde passar hoje." },
+  { text: "Peçam, e lhes será dado; busquem, e encontrarão; batam, e a porta lhes será aberta.", reference: "Mateus 7:7", theme: "Oportunidade", note: "Continue acreditando e buscando seus sonhos com fé." },
+
+  // 26 - 50
+  { text: "Não nos cansemos de fazer o bem, pois no tempo próprio colheremos, se não desanimarmos.", reference: "Gálatas 6:9", theme: "Perseverança", note: "Toda semente de bondade que você planta dá frutos no tempo certo." },
+  { text: "O Senhor é a minha luz e a minha salvação; de quem terei medo?", reference: "Salmos 27:1", theme: "Coragem", note: "Com luz no caminho, o medo perde espaço." },
+  { text: "Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.", reference: "Mateus 11:28", theme: "Descanso", note: "Permita-se desacelerar e encontrar descanso para a mente." },
+  { text: "Ainda que eu ande pelo vale da sombra da morte, não temerei mal nenhum, porque tu estás comigo.", reference: "Salmos 23:4", theme: "Companhia", note: "Mesmo nos dias nublados, você nunca está desamparado." },
+  { text: "Portanto, se alguém está em Cristo, é nova criação. As coisas antigas já passaram; eis que surgiram coisas novas!", reference: "2 Coríntios 5:17", theme: "Renovação", note: "Hoje é um ótimo dia para abraçar um novo começo." },
+  { text: "Sejam bondosos e compassivos uns para com os outros, perdoando-se mutuamente.", reference: "Efésios 4:32", theme: "Bondade", note: "A gentileza aquece o coração de quem dá e de quem recebe." },
+  { text: "O amor é paciente, o amor é bondoso. Não inveja, não se vangloria, não se orgulha.", reference: "1 Coríntios 13:4", theme: "Amor", note: "Pratique o amor nas pequenas atitudes do dia a dia." },
+  { text: "Busquem, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas serão acrescentadas a vocês.", reference: "Mateus 6:33", theme: "Confiança", note: "Quando o coração está em paz com o essencial, o resto se encaixa." },
+  { text: "Graças ao grande amor do Senhor é que não somos consumidos, pois as suas misericórdias são inesgotáveis. Renovam-se cada manhã!", reference: "Lamentações 3:22-23", theme: "Misericórdia", note: "Cada manhã traz um estoque novo de graça e esperança." },
+  { text: "O Senhor firmará os passos do homem bom e se agradará do seu caminho.", reference: "Salmos 37:23", theme: "Direção", note: "Seus passos estão sendo guiados com cuidado e firmeza." },
+  { text: "Porque o Senhor, o seu Deus, está no meio de você, poderoso para salvar. Ele se agradará de você com alegria; no seu amor a renovará.", reference: "Sofonias 3:17", theme: "Amor", note: "Você é profundamente amado e valorizado." },
+  { text: "Tudo tem o seu tempo determinado, e há tempo para todo propósito debaixo do céu.", reference: "Eclesiastes 3:1", theme: "Sabedoria", note: "Respeite o seu ritmo. Tudo floresce na estação certa." },
+  { text: "Façam tudo com amor.", reference: "1 Coríntios 16:14", theme: "Amor", note: "Coloque amor no que você fizer hoje e o resultado será lindo." },
+  { text: "Que o Deus da esperança os encha de toda alegria e paz, por sua confiança nele, para que vocês transbordem de esperança.", reference: "Romanos 15:13", theme: "Esperança", note: "Desejo que hoje seu coração transborde de paz e bons motivos para sorrir!" },
+  { text: "Em paz me deito e logo adormeço, pois só tu, Senhor, me fazes viver em segurança.", reference: "Salmos 4:8", theme: "Paz", note: "A tranquilidade de estar em boas mãos vale mais que tudo." },
+  { text: "Pois Deus não nos deu espírito de covardia, mas de poder, de amor e de equilíbrio.", reference: "2 Timóteo 1:7", theme: "Coragem", note: "Você carrega força, amor e sabedoria dentro de si." },
+  { text: "Os que semeiam com lágrimas, com cantos de alegria colherão.", reference: "Salmos 126:5", theme: "Colheita", note: "Todo esforço feito com fé se transforma em alegria." },
+  { text: "Sede fortes e corajosos, todos vocês que esperam no Senhor!", reference: "Salmos 31:24", theme: "Ânimo", note: "Mantenha a cabeça erguida: você é mais resiliente do que pensa." },
+  { text: "Acima de tudo, porém, revistam-se do amor, que é o elo perfeito.", reference: "Colossenses 3:14", theme: "Amor", note: "O amor une, cura e torna qualquer dia melhor." },
+  { text: "O Senhor é a minha força e o meu escudo; nele o meu coração confia, e dele recebo ajuda.", reference: "Salmos 28:7", theme: "Força", note: "Conte com uma força maior sempre que precisar de apoio." },
+  { text: "Deem graças em todas as circunstâncias, pois esta é a vontade de Deus para vocês.", reference: "1 Tessalonicenses 5:18", theme: "Gratidão", note: "Agradecer abre os olhos para perceber as bênçãos escondidas no dia." },
+  { text: "Aquele que começou boa obra em vocês vai completá-la até o dia de Cristo Jesus.", reference: "Filipenses 1:6", theme: "Confiança", note: "Sua história ainda tem capítulos maravilhosos pela frente." },
+  { text: "Como é bom render graças ao Senhor e cantar louvores ao teu nome, ó Altíssimo!", reference: "Salmos 92:1", theme: "Gratidão", note: "Comece ou termine o dia celebrando a vida." },
+  { text: "A resposta calma desvia a fúria, mas a palavra ríspida desperta a ira.", reference: "Provérbios 15:1", theme: "Sabedoria", note: "A doçura nas palavras abre portas e acalma corações." },
+  { text: "Vocês são a luz do mundo. Não se pode esconder uma cidade construída sobre um monte.", reference: "Mateus 5:14", theme: "Luz", note: "Não tenha medo de brilhar e inspirar as pessoas ao seu redor." },
+
+  // 51 - 75
+  { text: "O Senhor guardará a sua saída e a sua entrada, desde agora e para sempre.", reference: "Salmos 121:8", theme: "Proteção", note: "Por onde você for hoje, vá com tranquilidade e proteção." },
+  { text: "A esperança que se retarda deixa o coração doente, mas o anseio satisfeito é árvore de vida.", reference: "Provérbios 13:12", theme: "Esperança", note: "Continue sonhando! Seus sonhos merecem cuidado e paciência." },
+  { text: "Pois para Deus nada é impossível.", reference: "Lucas 1:37", theme: "Fé", note: "Nunca limite o que pode acontecer de bom na sua vida." },
+  { text: "Elevo os meus olhos para os montes: de onde me virá o socorro? O meu socorro vem do Senhor, que fez os céus e a terra.", reference: "Salmos 121:1-2", theme: "Ajuda", note: "Olhe para o alto: sempre existe ajuda e saída." },
+  { text: "A bondade e a fidelidade jamais me abandonarão.", reference: "Salmos 23:6", theme: "Bênção", note: "Coisas boas estão te perseguindo hoje. Receba com alegria!" },
+  { text: "Regozijem-se sempre no Senhor. Novamente direi: regozijem-se!", reference: "Filipenses 4:4", theme: "Alegria", note: "Escolha a alegria como companhia para o dia de hoje." },
+  { text: "Se Deus é por nós, quem será contra nós?", reference: "Romanos 8:31", theme: "Confiança", note: "Caminhe de cabeça erguida e coração tranquilo." },
+  { text: "O homem faz planos no seu coração, mas é o Senhor quem dirige os seus passos.", reference: "Provérbios 16:9", theme: "Direção", note: "Planeje com entusiasmo e confie na melhor direção." },
+  { text: "Melhor é serem dois do que um, porque têm melhor paga do seu trabalho. Se um cair, o outro levanta o seu companheiro.", reference: "Eclesiastes 4:9-10", theme: "Amizade", note: "Valorize hoje as pessoas queridas que caminham ao seu lado." },
+  { text: "A paz de Cristo seja o árbitro em seu coração.", reference: "Colossenses 3:15", theme: "Paz", note: "Deixe a paz guiar suas decisões hoje." },
+  { text: "Sonda-me, ó Deus, e conhece o meu coração; guia-me pelo caminho eterno.", reference: "Salmos 139:23-24", theme: "Direção", note: "Você é conhecido e guiado em cada detalhe." },
+  { text: "O Senhor é compassivo e misericordioso, mui paciente e cheio de amor.", reference: "Salmos 103:8", theme: "Amor", note: "Seja também paciente e gentil consigo mesmo hoje." },
+  { text: "Cantem ao Senhor um cântico novo, pois ele tem feito maravilhas.", reference: "Salmos 98:1", theme: "Alegria", note: "Coloque uma música boa e deixe a gratidão tomar conta do dia!" },
+  { text: "Ensina-nos a contar os nossos dias para que o nosso coração alcance sabedoria.", reference: "Salmos 90:12", theme: "Sabedoria", note: "Cada dia é precioso. Viva o hoje com presença e leveza." },
+  { text: "Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum dos seus benefícios.", reference: "Salmos 103:2", theme: "Gratidão", note: "Pense em três motivos para agradecer agora mesmo." },
+  { text: "E a paz de Deus, que excede todo o entendimento, guardará o coração e a mente de vocês.", reference: "Filipenses 4:7", theme: "Paz", note: "Que a serenidade abrace sua mente e seu coração hoje." },
+  { text: "Não tema, pois estou com você; não tenha medo, pois sou o seu Deus. Eu o fortalecerei e o ajudarei; eu o segurarei com a minha mão direita vitoriosa.", reference: "Isaías 41:10", theme: "Amparo", note: "Você está seguro e amparado em cada passo de hoje." },
+  { text: "O justo florescerá como a palmeira, crescerá como o cedro no Líbano.", reference: "Salmos 92:12", theme: "Crescimento", note: "Mesmo devagar, você está crescendo e florescendo." },
+  { text: "Tudo o que é verdadeiro, tudo o que é nobre, tudo o que é admirável... nisso pensai.", reference: "Filipenses 4:8", theme: "Leveza", note: "Alimente seus pensamentos com coisas boas e luminosas hoje." },
+  { text: "O Senhor cumprirá o seu propósito para comigo! O teu amor, Senhor, permanece para sempre.", reference: "Salmos 138:8", theme: "Propósito", note: "Cada etapa da sua jornada tem valor." },
+  { text: "Assim brilhe a luz de vocês diante dos outros, para que vejam as suas boas obras.", reference: "Mateus 5:16", theme: "Luz", note: "Um pequeno gesto de carinho pode mudar o dia de alguém." },
+  { text: "Espera no Senhor, anima-te, e ele fortalecerá o teu coração.", reference: "Salmos 27:14", theme: "Ânimo", note: "Tenha bom ânimo! O seu coração está sendo fortalecido." },
+  { text: "Deus é o nosso refúgio e a nossa fortaleza, auxílio sempre presente na adversidade.", reference: "Salmos 46:1", theme: "Refúgio", note: "Há um porto seguro disponível para você a qualquer momento." },
+  { text: "Aquietai-vos e sabei que eu sou Deus.", reference: "Salmos 46:10", theme: "Calma", note: "Faça uma pausa breve hoje e sinta a calma tomar conta." },
+  { text: "O Senhor está perto de todos os que o invocam, de todos os que o invocam com sinceridade.", reference: "Salmos 145:18", theme: "Presença", note: "Você é ouvido sempre que fala com o coração." },
+
+  // 76 - 100
+  { text: "A bênção do Senhor traz riqueza e não inclui dor alguma.", reference: "Provérbios 10:22", theme: "Bênção", note: "O que vem de Deus traz paz junto com a conquista." },
+  { text: "Deleite-se no Senhor, e ele atenderá aos desejos do seu coração.", reference: "Salmos 37:4", theme: "Alegria", note: "Quando o coração encontra alegria em Deus, os sonhos ganham vida." },
+  { text: "Porque a sua graça me basta, e o meu poder se aperfeiçoa na fraqueza.", reference: "2 Coríntios 12:9", theme: "Graça", note: "Você não precisa ser perfeito hoje; a graça te sustenta." },
+  { text: "Se alguém precisa de sabedoria, peça-a a Deus, que a todos dá livremente, de boa vontade.", reference: "Tiago 1:5", theme: "Sabedoria", note: "Precisa decidir algo hoje? Peça clareza e siga em paz." },
+  { text: "Toda boa dádiva e todo dom perfeito vêm do alto.", reference: "Tiago 1:17", theme: "Gratidão", note: "Cada coisa boa que chega até você é um presente especial." },
+  { text: "O Senhor é bom para todos; a sua compaixão alcança todas as suas criaturas.", reference: "Salmos 145:9", theme: "Bondade", note: "A bondade está ao seu redor em cada detalhe da criação." },
+  { text: "Bem-aventurado o homem que confia no Senhor, cuja esperança é o Senhor.", reference: "Jeremias 17:7", theme: "Esperança", note: "Quem confia cria raízes profundas e não teme o calor." },
+  { text: "Ele será como uma árvore plantada junto às águas e que estende as suas raízes para o ribeiro.", reference: "Jeremias 17:8", theme: "Vitalidade", note: "Mantenha suas raízes firmes no que te faz bem." },
+  { text: "No mundo vocês terão aflições; contudo, tenham ânimo! Eu venci o mundo.", reference: "João 16:33", theme: "Vitória", note: "Nenhum obstáculo é maior do que a esperança que vive em você." },
+  { text: "Eu vim para que tenham vida, e a tenham plenamente.", reference: "João 10:10", theme: "Vida", note: "Viva o dia de hoje com entusiasmo, propósito e plenitude!" },
+  { text: "Se vocês tiverem fé do tamanho de um grão de mostarda, nada lhes será impossível.", reference: "Mateus 17:20", theme: "Fé", note: "Um pequeno passo de fé já é suficiente para mover montanhas." },
+  { text: "Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos.", reference: "Provérbios 16:3", theme: "Conquista", note: "Comece seus projetos de hoje com propósito e dedicação." },
+  { text: "O coração ansioso deprime o homem, mas uma palavra bondosa o anima.", reference: "Provérbios 12:25", theme: "Gentileza", note: "Seja hoje a palavra amiga que alegra o dia de alguém." },
+  { text: "Aquele que anda com os sábios será cada vez mais sábio.", reference: "Provérbios 13:20", theme: "Sabedoria", note: "Cerque-se de pessoas e ideias que te inspiram a crescer." },
+  { text: "O nome do Senhor é uma torre forte; os justos correm para ela e estão seguros.", reference: "Provérbios 18:10", theme: "Segurança", note: "Você tem um lugar seguro para descansar sua mente." },
+  { text: "Não se aparte de você a benignidade e a fidelidade; ata-as ao teu pescoço, escreve-as na tábua do teu coração.", reference: "Provérbios 3:3", theme: "Fidelidade", note: "Leve a lealdade e o carinho em cada encontro de hoje." },
+  { text: "Pelo que você fizer, trabalhe de todo o coração, como para o Senhor.", reference: "Colossenses 3:23", theme: "Dedicação", note: "Fazer com capricho transforma o trabalho em realização." },
+  { text: "O meu Deus suprirá todas as necessidades de vocês, de acordo com as suas gloriosas riquezas.", reference: "Filipenses 4:19", theme: "Provisão", note: "O que você precisa para hoje não vai faltar." },
+  { text: "Pois somos feitura dele, criados em Cristo Jesus para as boas obras.", reference: "Efésios 2:10", theme: "Valor", note: "Você é uma obra única, criada com cuidado e propósito." },
+  { text: "Vivam em amor, como também Cristo nos amou.", reference: "Efésios 5:2", theme: "Amor", note: "Que o amor seja a sua marca registrada hoje." },
+  { text: "Sejam pacientes, tenham coragem e fortaleçam o coração.", reference: "Tiago 5:8", theme: "Paciência", note: "As melhores colheitas exigem tempo e calma." },
+  { text: "O Senhor dá força ao seu povo; o Senhor dá a seu povo a bênção da paz.", reference: "Salmos 29:11", theme: "Paz", note: "Receba hoje força para agir e paz para descansar." },
+  { text: "Busquei o Senhor, e ele me respondeu; livrou-me de todos os meus temores.", reference: "Salmos 34:4", theme: "Liberdade", note: "Deixe os medos para trás e siga com o coração leve." },
+  { text: "Provem e vejam como o Senhor é bom. Como é feliz o homem que nele se refugia!", reference: "Salmos 34:8", theme: "Felicidade", note: "Há muita bondade esperando para ser descoberta hoje." },
+  { text: "Os olhos do Senhor estão sobre os justos e os seus ouvidos estão atentos ao seu clamor.", reference: "Salmos 34:15", theme: "Atenção", note: "Você nunca passa despercebido; você é visto e cuidado." },
+
+  // 101 - 125
+  { text: "Perto está o Senhor dos que têm o coração quebrantado e salva os de espírito abatido.", reference: "Salmos 34:18", theme: "Consolo", note: "Nos dias sensíveis, o abraço de Deus fica ainda mais perto." },
+  { text: "Como é precioso o teu amor, ó Deus! Os homens encontram refúgio à sombra das tuas asas.", reference: "Salmos 36:7", theme: "Acolhimento", note: "Sinta-se acolhido e protegido neste dia." },
+  { text: "Pois em ti está a fonte da vida; graças à tua luz, vemos a luz.", reference: "Salmos 36:9", theme: "Luz", note: "A verdadeira luz renova o brilho do nosso olhar." },
+  { text: "Descansa no Senhor e espera nele.", reference: "Salmos 37:7", theme: "Calma", note: "Não tenha pressa ansiosa; o que é seu chega no tempo certo." },
+  { text: "Esperei com paciência no Senhor; ele se inclinou para mim e ouviu o meu clamor.", reference: "Salmos 40:1", theme: "Paciência", note: "Sua espera não é em vão; há resposta a caminho." },
+  { text: "Pôs um novo cântico na minha boca, um hino de louvor ao nosso Deus.", reference: "Salmos 40:3", theme: "Renovação", note: "Prepare-se para motivos novos de celebração!" },
+  { text: "Por que você está assim tão triste, ó minha alma? Ponha a sua esperança em Deus!", reference: "Salmos 42:11", theme: "Esperança", note: "Fale palavras de esperança ao seu próprio coração hoje." },
+  { text: "Envia a tua luz e a tua verdade; que elas me guiem.", reference: "Salmos 43:3", theme: "Direção", note: "Peça luz para enxergar as melhores oportunidades do dia." },
+  { text: "A nossa esperança está no Senhor; ele é o nosso auxílio e o nosso escudo.", reference: "Salmos 33:20", theme: "Proteção", note: "Siga confiante: você tem proteção para a caminhada." },
+  { text: "Alegre-se no Senhor e exulte o justo! Cantem de alegria todos os retos de coração!", reference: "Salmos 32:11", theme: "Alegria", note: "Permita-se sorrir mais hoje!" },
+  { text: "Eu o instruirei e o ensinarei no caminho que você deve seguir; eu o aconselharei e cuidarei de você.", reference: "Salmos 32:8", theme: "Orientação", note: "Você não precisa adivinhar tudo sozinho; há direção para você." },
+  { text: "Grande é o Senhor e digno de ser louvado; a sua grandeza não tem limites.", reference: "Salmos 145:3", theme: "Admiração", note: "Olhe para as maravilhas da vida com olhos de gratidão." },
+  { text: "Ele sara os que têm o coração quebrantado e cuida das suas feridas.", reference: "Salmos 147:3", theme: "Cura", note: "O tempo e o amor de Deus curam toda ferida." },
+  { text: "O Senhor sustenta todos os que caem e levanta todos os abatidos.", reference: "Salmos 145:14", theme: "Apoio", note: "Se tropeçar, há uma mão estendida para te levantar." },
+  { text: "O Senhor ama os justos. O Senhor protege o estrangeiro e sustém o órfão e a viúva.", reference: "Salmos 146:8-9", theme: "Justiça", note: "O cuidado divino alcança quem mais precisa." },
+  { text: "Como são belos os pés dos que anunciam boas novas!", reference: "Romanos 10:15", theme: "Boas Novas", note: "Leve boas notícias e palavras positivas por onde passar." },
+  { text: "A fé vem por se ouvir a mensagem.", reference: "Romanos 10:17", theme: "Fé", note: "Alimente sua mente com boas palavras todos os dias." },
+  { text: "Não se deixem vencer pelo mal, mas vençam o mal com o bem.", reference: "Romanos 12:21", theme: "Bondade", note: "Responder com o bem é a maior prova de força." },
+  { text: "Se possível, quanto depender de vocês, vivam em paz com todos os homens.", reference: "Romanos 12:18", theme: "Harmonia", note: "A paz começa nas pequenas escolhas de cada conversa." },
+  { text: "Ame cada um ao seu próximo como a si mesmo.", reference: "Mateus 22:39", theme: "Amor", note: "Cuide de si mesmo com carinho e estenda esse cuidado ao próximo." },
+  { text: "Em todo tempo ama o amigo, e na angústia se faz o irmão.", reference: "Provérbios 17:17", theme: "Amizade", note: "Mande uma mensagem carinhosa para um amigo hoje." },
+  { text: "Há amigos que são mais chegados do que um irmão.", reference: "Provérbios 18:24", theme: "Companheirismo", note: "Boas amizades são tesouros que aquecem a vida." },
+  { text: "Como o ferro afia o ferro, assim o homem afia o seu companheiro.", reference: "Provérbios 27:17", theme: "Crescimento", note: "Boas companhias nos ajudam a ser nossa melhor versão." },
+  { text: "O óleo e o perfume alegram o coração; assim o conselho doce do amigo é bom para a alma.", reference: "Provérbios 27:9", theme: "Amizade", note: "Uma boa conversa renova as energias do dia." },
+  { text: "Palavras agradáveis são como um favo de mel: doces para a alma e medicina para o corpo.", reference: "Provérbios 16:24", theme: "Gentileza", note: "Escolha palavras doces hoje; elas fazem bem a quem ouve e a quem fala." },
+
+  // 126 - 150
+  { text: "O temor do Senhor é o princípio da sabedoria.", reference: "Provérbios 9:10", theme: "Sabedoria", note: "A verdadeira sabedoria começa com humildade e respeito." },
+  { text: "Confie no Senhor e faça o bem; assim você habitará na terra e desfrutará segurança.", reference: "Salmos 37:3", theme: "Confiança", note: "Fazer o bem traz uma paz que nada substitui." },
+  { text: "Os mansos herdarão a terra e desfrutarão de grande paz.", reference: "Salmos 37:11", theme: "Serenidade", note: "A suavidade de espírito conquista o que a pressa não alcança." },
+  { text: "A boca do justo profere sabedoria, e a sua língua fala o que é justo.", reference: "Salmos 37:30", theme: "Sabedoria", note: "Que suas palavras hoje construam pontes." },
+  { text: "O Senhor é a minha rocha, a minha fortaleza e o meu libertador.", reference: "Salmos 18:2", theme: "Firmeza", note: "Você tem uma base sólida para enfrentar qualquer vento." },
+  { text: "Tu, Senhor, manténs acesa a minha lâmpada; o meu Deus transforma em luz as minhas trevas.", reference: "Salmos 18:28", theme: "Esperança", note: "Mesmo no escuro, uma luz se acende para te guiar." },
+  { text: "É Deus quem me reveste de força e torna perfeito o meu caminho.", reference: "Salmos 18:32", theme: "Força", note: "Você tem energia e preparo para cumprir seus objetivos hoje." },
+  { text: "Os céus declaram a glória de Deus; o firmamento proclama a obra das suas mãos.", reference: "Salmos 19:1", theme: "Beleza", note: "Olhe para o céu hoje e admire a beleza do mundo." },
+  { text: "Sejam agradáveis as palavras da minha boca e a meditação do meu coração perante a tua face.", reference: "Salmos 19:14", theme: "Pureza", note: "Cultive bons pensamentos e palavras gentis neste dia." },
+  { text: "Conceda-te ele o desejo do teu coração e leve a efeito todos os teus planos.", reference: "Salmos 20:4", theme: "Realização", note: "Que os seus bons projetos ganhem forma e sucesso!" },
+  { text: "Uns confiam em carros e outros em cavalos, mas nós confiamos no nome do Senhor, nosso Deus.", reference: "Salmos 20:7", theme: "Fé", note: "Nossa maior segurança não vem de fora, mas da fé no coração." },
+  { text: "O Senhor é o meu refúgio; ele me preserva da angústia e me cerca de cantos de livramento.", reference: "Salmos 32:7", theme: "Proteção", note: "Sinta-se cercado de boas notícias e proteção." },
+  { text: "A terra está cheia da bondade do Senhor.", reference: "Salmos 33:5", theme: "Bondade", note: "Procure sinais de bondade hoje — eles estão por toda parte." },
+  { text: "Bendito é o homem que faz do Senhor a sua confiança.", reference: "Salmos 40:4", theme: "Confiança", note: "Confiar traz leveza imediata para o coração." },
+  { text: "Como a corça anseia por águas correntes, assim a minha alma anseia por ti, ó Deus.", reference: "Salmos 42:1", theme: "Paz", note: "Busque momentos de silêncio e paz que revigoram a alma." },
+  { text: "De dia o Senhor dirige o seu amor, e de noite a sua canção está comigo.", reference: "Salmos 42:8", theme: "Companhia", note: "Do amanhecer ao anoitecer, você é acompanhado com amor." },
+  { text: "Deus reina sobre as nações; Deus está assentado em seu santo trono.", reference: "Salmos 47:8", theme: "Soberania", note: "Tudo está sob controle; respire aliviado." },
+  { text: "Pois este Deus é o nosso Deus para todo o sempre; ele será o nosso guia até o fim.", reference: "Salmos 48:14", theme: "Direção", note: "Você tem um guia fiel para toda a jornada." },
+  { text: "Cria em mim um coração puro, ó Deus, e renova dentro de mim um espírito estável.", reference: "Salmos 51:10", theme: "Renovação", note: "Peça um coração leve e uma mente equilibrada para hoje." },
+  { text: "Restaura-me a alegria da tua salvação e sustenta-me com um espírito pronto a obedecer.", reference: "Salmos 51:12", theme: "Alegria", note: "Que a alegria genuína volte a colorir o seu dia." },
+  { text: "Entregue suas preocupações ao Senhor, e ele o susterá; jamais permitirá que o justo venha a cair.", reference: "Salmos 55:22", theme: "Sustento", note: "Solte as preocupações e deixe-se sustentar." },
+  { text: "Quando eu tiver medo, confiarei em ti.", reference: "Salmos 56:3", theme: "Coragem", note: "A coragem não é ausência de medo, é escolher confiar." },
+  { text: "Em Deus confio e não terei medo.", reference: "Salmos 56:11", theme: "Confiança", note: "Substitua a dúvida pela confiança hoje." },
+  { text: "O meu coração está firme, ó Deus, o meu coração está firme; cantarei e louvarei!", reference: "Salmos 57:7", theme: "Firmeza", note: "Comece o dia com o coração firme e grato." },
+  { text: "O teu amor é melhor do que a vida! Por isso os meus lábios te exaltarão.", reference: "Salmos 63:3", theme: "Amor", note: "Sentir-se amado dá sentido e brilho a tudo." },
+
+  // 151 - 175
+  { text: "Somente em Deus, ó minha alma, espera silenciosa; dele vem a minha esperança.", reference: "Salmos 62:5", theme: "Esperança", note: "No silêncio do coração, a esperança se fortalece." },
+  { text: "Derramem diante dele o coração, pois Deus é o nosso refúgio.", reference: "Salmos 62:8", theme: "Desabafo", note: "Você pode conversar com Deus com total sinceridade." },
+  { text: "Deus tenha compaixão de nós e nos abençoe, e faça resplandecer o seu rosto sobre nós.", reference: "Salmos 67:1", theme: "Bênção", note: "Um dia abençoado começa com um coração aberto." },
+  { text: "Bendito seja o Senhor, que dia a dia leva o nosso fardo.", reference: "Salmos 68:19", theme: "Alívio", note: "Você tem ajuda diária para carregar o que parece pesado." },
+  { text: "Mas eu, quanto a mim, sempre terei esperança e cada vez mais te louvarei.", reference: "Salmos 71:14", theme: "Esperança", note: "Escolha manter a esperança viva, aconteça o que acontecer." },
+  { text: "A minha boca falará da tua justiça e da tua salvação todo o dia.", reference: "Salmos 71:15", theme: "Gratidão", note: "Compartilhe hoje algo bom que aconteceu na sua vida." },
+  { text: "Ainda que a minha mente e o meu corpo enfraqueçam, Deus é a força do meu coração e a minha herança para sempre.", reference: "Salmos 73:26", theme: "Força", note: "Quando o cansaço bater, há uma força interior que te renova." },
+  { text: "Quanto a mim, bom é estar perto de Deus; fiz do Soberano Senhor o meu refúgio.", reference: "Salmos 73:28", theme: "Paz", note: "Estar em paz com Deus é o melhor lugar para se estar." },
+  { text: "Tu és o Deus que realiza maravilhas; mostras o teu poder entre os povos.", reference: "Salmos 77:14", theme: "Maravilhas", note: "Acredite que coisas maravilhosas ainda vão acontecer!" },
+  { text: "Como é bom estar na tua casa! Melhor é um dia nos teus átrios do que mil noutro lugar.", reference: "Salmos 84:10", theme: "Alegria", note: "Valorize os momentos que trazem paz ao seu espírito." },
+  { text: "Pois o Senhor Deus é sol e escudo; o Senhor concede favor e honra.", reference: "Salmos 84:11", theme: "Proteção", note: "Ele ilumina como o sol e protege como um escudo." },
+  { text: "O amor e a fidelidade se encontraram; a justiça e a paz se beijaram.", reference: "Salmos 85:10", theme: "Harmonia", note: "Que o amor, a justiça e a paz caminhem juntos no seu dia." },
+  { text: "Ensina-me o teu caminho, Senhor, para que eu ande na tua verdade.", reference: "Salmos 86:11", theme: "Direção", note: "Aprender algo novo hoje torna a jornada mais rica." },
+  { text: "Senhor, tu és bom e perdoador, rico em graça para com todos os que te invocam.", reference: "Salmos 86:5", theme: "Graça", note: "Sempre há espaço para recomeçar com leveza." },
+  { text: "Cantarei para sempre o amor do Senhor; com a minha boca anunciarei a tua fidelidade por todas as gerações.", reference: "Salmos 89:1", theme: "Fidelidade", note: "A fidelidade atravessa o tempo e sustenta cada geração." },
+  { text: "Feliz é o povo que conhece o som festivo, que anda à luz da tua presença, Senhor.", reference: "Salmos 89:15", theme: "Felicidade", note: "Andar na luz traz clareza e alegria para cada escolha." },
+  { text: "Satisfaze-nos pela manhã com o teu amor leal, e todos os nossos dias cantaremos felizes.", reference: "Salmos 90:14", theme: "Alegria", note: "Comece o dia recebendo amor e gratidão." },
+  { text: "Aquele que habita no abrigo do Altíssimo e descansa à sombra do Todo-poderoso pode dizer ao Senhor: Tu és o meu refúgio.", reference: "Salmos 91:1-2", theme: "Abrigo", note: "Descanse à sombra de quem cuida de você." },
+  { text: "Porque ele dará ordens aos seus anjos a seu respeito, para que o guardem em todos os seus caminhos.", reference: "Salmos 91:11", theme: "Proteção", note: "Você tem proteção por onde quer que passe hoje." },
+  { text: "Quando o meu coração se encheu de ansiedade, as tuas consolações me trouxeram alegria.", reference: "Salmos 94:19", theme: "Consolo", note: "Mesmo nos momentos tensos, existe conforto para a alma." },
+  { text: "Venham, cantemos com alegria ao Senhor; aclamemos a Rocha da nossa salvação.", reference: "Salmos 95:1", theme: "Alegria", note: "Celebre a vida hoje com entusiasmo!" },
+  { text: "Alegrem-se no Senhor, justos, e louvem o seu santo nome.", reference: "Salmos 97:12", theme: "Gratidão", note: "A gratidão transforma um dia comum em um dia especial." },
+  { text: "Entrem por suas portas com ações de graças e em seus átrios com louvor; deem-lhe graças e bendigam o seu nome.", reference: "Salmos 100:4", theme: "Gratidão", note: "Abra as portas do seu dia agradecendo!" },
+  { text: "Pois o Senhor é bom e o seu amor leal é eterno; a sua fidelidade permanece por todas as gerações.", reference: "Salmos 100:5", theme: "Amor", note: "Você pode contar com um amor que nunca muda." },
+  { text: "Como é grande o seu amor por aqueles que o temem: tão grande quanto a altura dos céus acima da terra.", reference: "Salmos 103:11", theme: "Amor", note: "O amor que te envolve é imenso e sem medidas." },
+
+  // 176 - 200
+  { text: "Como um pai tem compaixão de seus filhos, assim o Senhor tem compaixão dos que o temem.", reference: "Salmos 103:13", theme: "Compaixão", note: "Você é tratado com ternura e compreensão." },
+  { text: "Que a glória do Senhor permaneça para sempre! Alegre-se o Senhor em suas obras!", reference: "Salmos 104:31", theme: "Natureza", note: "Repare na beleza da natureza ao seu redor hoje." },
+  { text: "Busquem o Senhor e o seu poder; busquem sempre a sua presença.", reference: "Salmos 105:4", theme: "Presença", note: "A melhor companhia para hoje está a uma oração de distância." },
+  { text: "Deem graças ao Senhor, pois ele é bom; o seu amor dura para sempre.", reference: "Salmos 107:1", theme: "Gratidão", note: "Sempre há algo pelo qual agradecer hoje." },
+  { text: "Acalmaste a tempestade e as ondas se aquietaram.", reference: "Salmos 107:29", theme: "Calma", note: "Qualquer tempestade pode se acalmar e dar lugar à bonança." },
+  { text: "Com Deus alcançaremos a vitória.", reference: "Salmos 108:13", theme: "Vitória", note: "Você tem tudo o que precisa para superar os desafios de hoje." },
+  { text: "Grandes são as obras do Senhor; são meditadas por todos os que nelas têm prazer.", reference: "Salmos 111:2", theme: "Admiração", note: "Olhe com curiosidade e encanto para as pequenas maravilhas do dia." },
+  { text: "Não temerá más notícias; o seu coração está firme, confiante no Senhor.", reference: "Salmos 112:7", theme: "Firmeza", note: "Mantenha a serenidade diante de qualquer novidade." },
+  { text: "Do nascente ao poente, seja louvado o nome do Senhor!", reference: "Salmos 113:3", theme: "Luz", note: "Do nascer ao pôr do sol, que seu dia seja luminoso." },
+  { text: "Amo o Senhor, porque ele me ouviu quando lhe supliquei.", reference: "Salmos 116:1", theme: "Gratidão", note: "Suas orações são ouvidas com carinho." },
+  { text: "Retorne ao seu descanso, ó minha alma, porque o Senhor tem sido bom para você!", reference: "Salmos 116:7", theme: "Descanso", note: "Permita-se descansar o coração hoje; tudo ficará bem." },
+  { text: "Na minha angústia clamei ao Senhor; e o Senhor me respondeu, pondo-me em lugar espaçoso.", reference: "Salmos 118:5", theme: "Liberdade", note: "Sempre há espaço para respirar, crescer e recomeçar." },
+  { text: "O Senhor está comigo; não temerei.", reference: "Salmos 118:6", theme: "Coragem", note: "Você não está só; avance com tranquilidade." },
+  { text: "A pedra que os construtores rejeitaram tornou-se a pedra angular.", reference: "Salmos 118:22", theme: "Valor", note: "O que parecia pequeno pode se tornar a base de algo grandioso." },
+  { text: "Tu és o meu Deus; graças te darei! Ó meu Deus, eu te exaltarei!", reference: "Salmos 118:28", theme: "Gratidão", note: "Agradeça por mais um dia de vida e saúde." },
+  { text: "Alegro-me nos teus estatutos e não me esqueço da tua palavra.", reference: "Salmos 119:16", theme: "Alegria", note: "Boas verdades trazem alegria duradoura." },
+  { text: "Grande paz têm os que amam a tua lei, e para eles não há tropeço.", reference: "Salmos 119:165", theme: "Paz", note: "Andar no caminho do bem traz uma paz inabalável." },
+  { text: "A exposição das tuas palavras dá luz; dá entendimento aos simples.", reference: "Salmos 119:130", theme: "Clareza", note: "Uma boa ideia ou palavra pode iluminar todo o seu dia." },
+  { text: "Alegrei-me com os que me disseram: Vamos à casa do Senhor!", reference: "Salmos 122:1", theme: "Comunhão", note: "Estar com pessoas do bem renova nossas energias." },
+  { text: "Haja paz dentro dos teus muros e segurança dentro dos teus palácios.", reference: "Salmos 122:7", theme: "Paz", note: "Que haja muita paz dentro do seu lar hoje!" },
+  { text: "Os que confiam no Senhor são como o monte Sião, que não se abala, mas permanece para sempre.", reference: "Salmos 125:1", theme: "Firmeza", note: "Com fé no coração, você permanece firme mesmo nos dias de vento." },
+  { text: "Feliz é o povo cujo Deus é o Senhor!", reference: "Salmos 144:15", theme: "Alegria", note: "Celebre hoje cada conquista, grande ou pequena." },
+  { text: "Se o Senhor não edificar a casa, em vão trabalham os que a edificam.", reference: "Salmos 127:1", theme: "Sabedoria", note: "Construa seus planos sobre bases de amor e paz." },
+  { text: "Como é bom e agradável quando os irmãos convivem em união!", reference: "Salmos 133:1", theme: "União", note: "A união torna qualquer caminhada mais leve e feliz." },
+  { text: "Eu te louvo porque me fizeste de modo especial e admirável.", reference: "Salmos 139:14", theme: "Autoestima", note: "Você é único, especial e feito com muito cuidado!" },
+
+  // 201 - 225
+  { text: "Se eu subir aos céus, lá estás; se eu fizer a minha cama na sepultura, também lá estás.", reference: "Salmos 139:8", theme: "Presença", note: "Não há lugar onde você esteja sem proteção e amor." },
+  { text: "Ainda que a minha caminhada seja longa, a tua mão direita me sustenta.", reference: "Salmos 139:10", theme: "Sustento", note: "Uma mão amiga te segura firme hoje." },
+  { text: "Faze-me ouvir do teu amor leal pela manhã, pois em ti confio.", reference: "Salmos 143:8", theme: "Manhã", note: "Que a primeira notícia do seu coração hoje seja o amor." },
+  { text: "Ensina-me a fazer a tua vontade, pois tu és o meu Deus; que o teu bondoso Espírito me conduza por terreno plano.", reference: "Salmos 143:10", theme: "Direção", note: "Dê um passo de cada vez na direção certa." },
+  { text: "O Senhor é bom, a sua misericórdia dura para sempre.", reference: "1 Crônicas 16:34", theme: "Misericórdia", note: "Cada dia é uma nova oportunidade de experimentar bondade." },
+  { text: "Alegre-se o coração dos que buscam o Senhor!", reference: "1 Crônicas 16:10", theme: "Alegria", note: "Que a busca pelo bem traga sorriso ao seu rosto." },
+  { text: "Sejam fortes e não desanimem, pois o trabalho de vocês será recompensado.", reference: "2 Crônicas 15:7", theme: "Recompensa", note: "Todo esforço honesto vale a pena e gera frutos." },
+  { text: "A batalha não é de vocês, mas de Deus.", reference: "2 Crônicas 20:15", theme: "Alívio", note: "Você não precisa resolver tudo na força do braço." },
+  { text: "Creiam no Senhor, o seu Deus, e estarão seguros.", reference: "2 Crônicas 20:20", theme: "Segurança", note: "A confiança traz estabilidade para o coração." },
+  { text: "A mão do nosso Deus é para o bem de todos os que o buscam.", reference: "Esdras 8:22", theme: "Bondade", note: "O bem está trabalhando a seu favor." },
+  { text: "Não temas, porque eu sou contigo.", reference: "Isaías 43:5", theme: "Coragem", note: "Afaste o medo; você está muito bem acompanhado." },
+  { text: "Quando você atravessar as águas, eu estarei com você; quando atravessar os rios, eles não o encobrirão.", reference: "Isaías 43:2", theme: "Proteção", note: "Você vai atravessar qualquer fase difícil com vitória." },
+  { text: "Eis que faço uma coisa nova, agora mesmo ela está surgindo; porventura não a percebeis?", reference: "Isaías 43:19", theme: "Novidade", note: "Fique atento: algo novo e bom está brotando na sua vida." },
+  { text: "Derramarei água sobre a terra sedenta, e torrentes sobre a terra seca.", reference: "Isaías 44:3", theme: "Esperança", note: "Mesmo onde parecia seco, a vida pode florescer." },
+  { text: "Ainda que os montes se retirem e as colinas sejam removidas, o meu amor por você jamais mudará.", reference: "Isaías 54:10", theme: "Amor", note: "O amor verdadeiro é firme mesmo quando tudo ao redor muda." },
+  { text: "Grande será a paz dos seus filhos.", reference: "Isaías 54:13", theme: "Paz", note: "Abençoe hoje sua família e as pessoas que você ama." },
+  { text: "Vocês sairão com alegria e serão conduzidos em paz; os montes e as colinas romperão em canto diante de vocês.", reference: "Isaías 55:12", theme: "Alegria", note: "Que o seu caminho hoje seja acompanhado de alegria e paz!" },
+  { text: "Assim como a chuva e a neve descem dos céus e não voltam sem regar a terra, assim também ocorre com a minha palavra.", reference: "Isaías 55:10-11", theme: "Propósito", note: "Nenhuma palavra de fé se perde; todas produzem frutos." },
+  { text: "Levante-se, refulja! Porque chegou a sua luz, e a glória do Senhor raia sobre você.", reference: "Isaías 60:1", theme: "Luz", note: "Levante-se com brilho nos olhos: hoje é seu dia de brilhar!" },
+  { text: "O Senhor o guiará constantemente; satisfará os seus desejos numa terra ressequida.", reference: "Isaías 58:11", theme: "Vitalidade", note: "Você será como um jardim bem regado, cheio de vida." },
+  { text: "Tu conservarás em perfeita paz aquele cujo propósito é firme, porque em ti confia.", reference: "Isaías 26:3", theme: "Paz", note: "Mente firme na confiança gera uma paz profunda." },
+  { text: "Confiem para sempre no Senhor, pois o Senhor, somente o Senhor, é a Rocha eterna.", reference: "Isaías 26:4", theme: "Firmeza", note: "Apoie seus planos no que é eterno e verdadeiro." },
+  { text: "O fruto da justiça será paz; o resultado da justiça será tranquilidade e confiança para sempre.", reference: "Isaías 32:17", theme: "Tranquilidade", note: "Fazer o que é certo traz tranquilidade para dormir e acordar." },
+  { text: "O deserto e a terra ressequida se alegrarão; o ermo exultará e florescerá como a tulipa.", reference: "Isaías 35:1", theme: "Florescer", note: "É tempo de florescer, mesmo depois de estações difíceis." },
+  { text: "Fortaleçam as mãos cansadas, firmem os joelhos vacilantes.", reference: "Isaías 35:3", theme: "Ânimo", note: "Respire, estique os ombros e siga com novo ânimo!" },
+
+  // 226 - 250
+  { text: "Digam aos de coração temeroso: Sejam fortes, não tenham medo!", reference: "Isaías 35:4", theme: "Coragem", note: "Seja forte hoje; boas mudanças estão a caminho." },
+  { text: "Até na velhice eu serei o mesmo, e ainda quando tiverem cabelos brancos eu os susterei.", reference: "Isaías 46:4", theme: "Cuidado", note: "Em todas as fases da vida, você é sustentado com amor." },
+  { text: "Eu o gravei nas palmas das minhas mãos.", reference: "Isaías 49:16", theme: "Amor", note: "Você nunca é esquecido; seu nome está bem guardado." },
+  { text: "Cantem de alegria, ó céus; exulte, ó terra; rompam em cantos, ó montes!", reference: "Isaías 49:13", theme: "Alegria", note: "Há motivos para celebrar a vida hoje!" },
+  { text: "O Senhor Soberano me deu língua instruída, para conhecer a palavra que sustém o exausto.", reference: "Isaías 50:4", theme: "Encorajamento", note: "Uma palavra certa na hora certa pode levantar alguém hoje." },
+  { text: "Como são belos nos montes os pés daquele que anuncia boas notícias, que proclama a paz!", reference: "Isaías 52:7", theme: "Paz", note: "Seja um mensageiro de boas notícias e esperança!" },
+  { text: "Com amor eterno eu te amei; com bondade te atraí.", reference: "Jeremias 31:3", theme: "Amor", note: "Você é amado com um amor que não tem começo nem fim." },
+  { text: "Transformarei o pranto deles em júbilo; eu os consolarei e lhes darei alegria em lugar de tristeza.", reference: "Jeremias 31:13", theme: "Alegria", note: "A tristeza não tem a última palavra; a alegria vem!" },
+  { text: "Há esperança para o teu futuro, diz o Senhor.", reference: "Jeremias 31:17", theme: "Esperança", note: "Olhe para frente com otimismo: o melhor ainda está por vir." },
+  { text: "Saciarei o cansado e satisfarei a todo o que está abatido.", reference: "Jeremias 31:25", theme: "Renovação", note: "Que hoje você encontre descanso e renovação para o corpo e a alma." },
+  { text: "Clama a mim, e responder-te-ei, e anunciar-te-ei coisas grandes e firmes que não sabes.", reference: "Jeremias 33:3", theme: "Descoberta", note: "Há coisas lindas que você ainda nem imagina preparadas para você." },
+  { text: "Bom é o Senhor para os que esperam por ele, para a alma que o busca.", reference: "Lamentações 3:25", theme: "Bondade", note: "Quem espera com fé nunca se decepciona." },
+  { text: "Bom é aguardar tranquilo a salvação do Senhor.", reference: "Lamentações 3:26", theme: "Paciência", note: "A tranquilidade na espera revela um coração confiante." },
+  { text: "Porei em vocês um espírito novo e tirarei de vocês o coração de pedra, dando-lhes um coração de carne.", reference: "Ezequiel 36:26", theme: "Renovação", note: "Um coração sensível e renovado enxerga beleza em tudo." },
+  { text: "Farei descer chuvas de bênçãos.", reference: "Ezequiel 34:26", theme: "Bênção", note: "Prepare o coração para receber boas surpresas." },
+  { text: "Os sábios resplandecerão como o fulgor do firmamento.", reference: "Daniel 12:3", theme: "Sabedoria", note: "A sabedoria e a bondade fazem uma pessoa brilhar." },
+  { text: "Não tenham medo, pois a terra se alegrará e exultará. O Senhor tem feito grandes coisas!", reference: "Joel 2:21", theme: "Alegria", note: "Tire o medo do caminho e deixe espaço para a alegria." },
+  { text: "Eu vos restituirei os anos que foram consumidos.", reference: "Joel 2:25", theme: "Restauração", note: "Nada está perdido; o que passou pode ser restaurado em dobro." },
+  { text: "Ele te declarou, ó homem, o que é bom: que pratiques a justiça, ames a misericórdia e andes humildemente com o teu Deus.", reference: "Miquéias 6:8", theme: "Propósito", note: "Simplicidade, justiça e bondade resumem uma vida feliz." },
+  { text: "Quanto a mim, observarei atentamente o Senhor, esperarei no Deus da minha salvação; o meu Deus me ouvirá.", reference: "Miquéias 7:7", theme: "Esperança", note: "Mantenha os olhos no alto; você está sendo ouvido." },
+  { text: "Ainda que eu caia, me levantarei; ainda que eu esteja nas trevas, o Senhor será a minha luz.", reference: "Miquéias 7:8", theme: "Resiliência", note: "Cair faz parte da caminhada; levantar com fé é o que importa!" },
+  { text: "O Soberano Senhor é a minha força; ele faz os meus pés como os do cervo; faz-me andar em lugares altos.", reference: "Habacuque 3:19", theme: "Força", note: "Você vai superar obstáculos com agilidade e firmeza." },
+  { text: "Ainda que a figueira não floresça... todavia eu me alegrarei no Senhor, exultarei no Deus da minha salvação!", reference: "Habacuque 3:17-18", theme: "Alegria", note: "A verdadeira alegria não depende das circunstâncias perfeitas." },
+  { text: "Não por força nem por violência, mas pelo meu Espírito, diz o Senhor dos Exércitos.", reference: "Zacarias 4:6", theme: "Graça", note: "As maiores conquistas acontecem com leveza, não com desgaste." },
+  { text: "Quem despreza o dia dos pequenos começos?", reference: "Zacarias 4:10", theme: "Começo", note: "Valorize cada pequeno passo de hoje; grandes histórias começam assim." },
+
+  // 251 - 275
+  { text: "A glória desta última casa será maior do que a da primeira, diz o Senhor dos Exércitos; e neste lugar darei a paz.", reference: "Ageu 2:9", theme: "Futuro", note: "O que está sendo construído agora será ainda mais belo!" },
+  { text: "Para vocês que reverenciam o meu nome, o sol da justiça se levantará trazendo cura em suas asas.", reference: "Malaquias 4:2", theme: "Cura", note: "Um novo sol nasce trazendo cura, calor e alegria!" },
+  { text: "Bem-aventurados os humildes de espírito, pois deles é o Reino dos céus.", reference: "Mateus 5:3", theme: "Humildade", note: "A humildade abre espaço para aprender e crescer." },
+  { text: "Bem-aventurados os mansos, pois eles herdarão a terra.", reference: "Mateus 5:5", theme: "Mansidão", note: "A gentileza tem uma força silenciosa que transforma ambientes." },
+  { text: "Bem-aventurados os misericordiosos, pois obterão misericórdia.", reference: "Mateus 5:7", theme: "Compaixão", note: "Quem espalha compreensão colhe acolhimento." },
+  { text: "Bem-aventurados os puros de coração, pois verão a Deus.", reference: "Mateus 5:8", theme: "Pureza", note: "Um coração sincero enxerga beleza onde outros não veem." },
+  { text: "Observem as aves do céu: não semeiam nem colhem... contudo, o Pai celestial as alimenta. Não têm vocês muito mais valor do que elas?", reference: "Mateus 6:26", theme: "Valor", note: "Você tem um valor imenso e é cuidado todos os dias." },
+  { text: "Portanto, não se preocupem com o amanhã, pois o amanhã trará as suas próprias preocupações. Basta a cada dia o seu próprio mal.", reference: "Mateus 6:34", theme: "Presente", note: "Viva um dia de cada vez; hoje já tem tudo o que você precisa." },
+  { text: "Façam aos outros o que vocês querem que eles façam a vocês.", reference: "Mateus 7:12", theme: "Empatia", note: "Trate as pessoas com o mesmo carinho que você gosta de receber." },
+  { text: "Onde estiverem dois ou três reunidos em meu nome, ali estou no meio deles.", reference: "Mateus 18:20", theme: "Comunhão", note: "Quando nos unimos para o bem, nunca estamos sós." },
+  { text: "Para o homem é impossível, mas para Deus todas as coisas são possíveis.", reference: "Mateus 19:26", theme: "Possibilidade", note: "Não desista daquilo que parece difícil; há sempre um caminho." },
+  { text: "Tudo é possível àquele que crê.", reference: "Marcos 9:23", theme: "Fé", note: "Acredite no potencial de transformação deste dia." },
+  { text: "Portanto, tudo o que vocês pedirem em oração, creiam que já o receberam, e assim sucederá.", reference: "Marcos 11:24", theme: "Fé", note: "Ore com esperança e um coração confiante." },
+  { text: "Não tenha medo; tão somente creia.", reference: "Marcos 5:36", theme: "Confiança", note: "Quando a dúvida aparecer, responda com fé." },
+  { text: "Deem, e lhes será dado: uma boa medida, calcada, sacudida e transbordante será dada a vocês.", reference: "Lucas 6:38", theme: "Generosidade", note: "Quem pratica a generosidade vive cercado de abundância." },
+  { text: "Alegrem-se porque os seus nomes estão escritos nos céus!", reference: "Lucas 10:20", theme: "Alegria", note: "Você tem motivos eternos para sorrir hoje." },
+  { text: "Não tenha medo, pequeno rebanho, pois foi do agrado do Pai dar-lhes o Reino.", reference: "Lucas 12:32", theme: "Acolhimento", note: "Você é acolhido e amado com generosidade." },
+  { text: "Quem é fiel no pouco, também é fiel no muito.", reference: "Lucas 16:10", theme: "Fidelidade", note: "Capriche nas pequenas tarefas de hoje; elas preparam grandes conquistas." },
+  { text: "Porque Deus tanto amou o mundo que deu o seu Filho Unigênito.", reference: "João 3:16", theme: "Amor", note: "O maior presente de todos já foi dado por amor a você." },
+  { text: "Quem crê em mim, como diz a Escritura, do seu interior fluirão rios de água viva.", reference: "João 7:38", theme: "Vida", note: "Deixe transbordar vida, ânimo e bondade de dentro de você." },
+  { text: "Eu sou a luz do mundo. Quem me segue nunca andará em trevas, mas terá a luz da vida.", reference: "João 8:12", theme: "Luz", note: "Caminhe na luz e deixe para trás toda escuridão." },
+  { text: "Conhecerão a verdade, e a verdade os libertará.", reference: "João 8:32", theme: "Liberdade", note: "A verdade traz leveza e liberdade para viver melhor." },
+  { text: "Eu sou a videira; vocês são os ramos. Se alguém permanecer em mim e eu nele, esse dará muito fruto.", reference: "João 15:5", theme: "Frutos", note: "Conectado ao que é bom, sua vida produzirá lindos frutos." },
+  { text: "Como o Pai me amou, assim eu os amei; permaneçam no meu amor.", reference: "João 15:9", theme: "Amor", note: "Permaneça em um ambiente de amor e paz hoje." },
+  { text: "Tenho dito estas palavras para que a minha alegria esteja em vocês e a alegria de vocês seja completa.", reference: "João 15:11", theme: "Alegria", note: "A alegria completa é um presente para o seu dia!" },
+
+  // 276 - 300
+  { text: "O meu mandamento é este: amem-se uns aos outros como eu os amei.", reference: "João 15:12", theme: "Amor", note: "Demonstre carinho às pessoas ao seu redor hoje." },
+  { text: "Não foram vocês que me escolheram, mas eu os escolhi para que vão e deem fruto, fruto que permaneça.", reference: "João 15:16", theme: "Propósito", note: "Você foi escolhido para deixar uma marca bonita no mundo." },
+  { text: "Há maior felicidade em dar do que em receber.", reference: "Atos 20:35", theme: "Generosidade", note: "Compartilhar um sorriso ou ajuda traz uma alegria única." },
+  { text: "Pois nele vivemos, nos movemos e existimos.", reference: "Atos 17:28", theme: "Vida", note: "Cada respiração hoje é um convite para celebrar a vida." },
+  { text: "A esperança não nos decepciona, porque Deus derramou seu amor em nossos corações.", reference: "Romanos 5:5", theme: "Esperança", note: "Esperar no amor nunca é tempo perdido." },
+  { text: "Portanto, já não há nenhuma condenação para os que estão em Cristo Jesus.", reference: "Romanos 8:1", theme: "Liberdade", note: "Deixe a culpa de lado e siga em frente com leveza." },
+  { text: "Em todas estas coisas somos mais que vencedores, por meio daquele que nos amou.", reference: "Romanos 8:37", theme: "Vitória", note: "Você foi feito para vencer com amor e perseverança." },
+  { text: "Pois estou convencido de que nem morte nem vida... nada poderá nos separar do amor de Deus.", reference: "Romanos 8:38-39", theme: "Amor", note: "Nada pode apagar o amor que cuida de você." },
+  { text: "Não se amoldem ao padrão deste mundo, mas transformem-se pela renovação da sua mente.", reference: "Romanos 12:2", theme: "Renovação", note: "Renove seus pensamentos hoje com ideias que edificam." },
+  { text: "Dediquem-se uns aos outros com amor fraternal. Prefiram dar honra aos outros mais do que a vocês.", reference: "Romanos 12:10", theme: "Respeito", note: "Reconhecer o valor dos outros torna o mundo mais gentil." },
+  { text: "Nunca lhes falte o zelo, sejam fervorosos no espírito, sirvam ao Senhor.", reference: "Romanos 12:11", theme: "Entusiasmo", note: "Coloque entusiasmo e energia boa no que você fizer hoje!" },
+  { text: "Alegrem-se com os que se alegram; chorem com os que choram.", reference: "Romanos 12:15", theme: "Empatia", note: "Estar presente na vida de alguém faz toda a diferença." },
+  { text: "O amor não pratica o mal contra o próximo. Portanto, o amor é o cumprimento da lei.", reference: "Romanos 13:10", theme: "Amor", note: "Quando escolhemos o amor, sempre acertamos o caminho." },
+  { text: "O Reino de Deus não é comida nem bebida, mas justiça, paz e alegria no Espírito Santo.", reference: "Romanos 14:17", theme: "Paz", note: "Busque justiça, paz e alegria como prioridades do dia." },
+  { text: "Busquemos, pois, as coisas que promovem a paz e a edificação mútua.", reference: "Romanos 14:19", theme: "Harmonia", note: "Construa pontes de paz em cada conversa hoje." },
+  { text: "Aceitem-se uns aos outros, da mesma forma com que Cristo os aceitou.", reference: "Romanos 15:7", theme: "Acolhimento", note: "Acolha as diferenças com respeito e coração aberto." },
+  { text: "O olho não viu, o ouvido não ouviu, e ninguém jamais imaginou o que Deus preparou para aqueles que o amam.", reference: "1 Coríntios 2:9", theme: "Surpresa", note: "Coisas extraordinárias podem surgir quando menos se espera." },
+  { text: "Tudo sofre, tudo crê, tudo espera, tudo suporta. O amor nunca perece.", reference: "1 Coríntios 13:7-8", theme: "Amor", note: "O amor é a força mais duradoura que existe." },
+  { text: "Assim, permanecem agora estes três: a fé, a esperança e o amor. O maior deles, porém, é o amor.", reference: "1 Coríntios 13:13", theme: "Amor", note: "Leve fé, esperança e amor na bagagem de hoje." },
+  { text: "Estejam vigilantes, mantenham-se firmes na fé, sejam homens de coragem, sejam fortes.", reference: "1 Coríntios 16:13", theme: "Coragem", note: "Mantenha a postura firme e o coração corajoso!" },
+  { text: "Portanto, meus amados irmãos, mantenham-se firmes, e que nada os abale. Sejam sempre dedicados à obra do Senhor, pois vocês sabem que, no Senhor, o trabalho de vocês não será inútil.", reference: "1 Coríntios 15:58", theme: "Perseverança", note: "Nenhum esforço feito com amor é em vão." },
+  { text: "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, Pai das misericórdias e Deus de toda consolação.", reference: "2 Coríntios 1:3", theme: "Consolo", note: "Existe consolo disponível para qualquer momento difícil." },
+  { text: "Onde está o Espírito do Senhor, aí há liberdade.", reference: "2 Coríntios 3:17", theme: "Liberdade", note: "Respire a liberdade de ser quem você é com paz." },
+  { text: "Pois Deus, que disse: 'Das trevas resplandeça a luz', ele mesmo brilhou em nossos corações.", reference: "2 Coríntios 4:6", theme: "Luz", note: "Há uma luz interior que nenhum dia nublado apaga." },
+  { text: "Vivemos por fé, e não pelo que vemos.", reference: "2 Coríntios 5:7", theme: "Fé", note: "Confie no que está sendo preparado, mesmo antes de ver." },
+
+  // 301 - 325
+  { text: "Cada um dê conforme determinou em seu coração, não com pesar ou por obrigação, pois Deus ama quem dá com alegria.", reference: "2 Coríntios 9:7", theme: "Generosidade", note: "Ajudar com alegria multiplica a felicidade." },
+  { text: "E Deus é poderoso para fazer que lhes seja acrescentada toda a graça, para que em todas as coisas, em todo o tempo, tendo tudo o que é necessário, vocês transbordem em toda boa obra.", reference: "2 Coríntios 9:8", theme: "Abundância", note: "Que não falte o necessário e sobre motivo para fazer o bem!" },
+  { text: "A graça do Senhor Jesus Cristo, o amor de Deus e a comunhão do Espírito Santo sejam com todos vocês.", reference: "2 Coríntios 13:14", theme: "Bênção", note: "Receba graça, amor e boa companhia para o seu dia." },
+  { text: "Mas o fruto do Espírito é amor, alegria, paz, paciência, amabilidade, bondade, fidelidade, mansidão e domínio próprio.", reference: "Gálatas 5:22-23", theme: "Virtudes", note: "Cultive hoje ao menos uma dessas belas sementes no coração." },
+  { text: "Levemos os fardos pesados uns dos outros e, assim, cumpriremos a lei de Cristo.", reference: "Gálatas 6:2", theme: "Solidariedade", note: "Dividir o peso torna o caminho de todos mais leve." },
+  { text: "Portanto, enquanto temos oportunidade, façamos o bem a todos.", reference: "Gálatas 6:10", theme: "Bondade", note: "Hoje é uma ótima oportunidade para praticar o bem." },
+  { text: "Àquele que é capaz de fazer infinitamente mais do que tudo o que pedimos ou pensamos, de acordo com o seu poder que atua em nós, a ele seja a glória!", reference: "Efésios 3:20", theme: "Possibilidade", note: "Sonhe alto! O bem pode surpreender você muito além do esperado." },
+  { text: "Sejam completamente humildes e dóceis, e sejam pacientes, suportando uns aos outros com amor.", reference: "Efésios 4:2", theme: "Paciência", note: "A paciência e a doçura resolvem o que a pressa complica." },
+  { text: "Façam todo o esforço para conservar a unidade do Espírito pelo vínculo da paz.", reference: "Efésios 4:3", theme: "União", note: "Valorize a harmonia nas suas relações hoje." },
+  { text: "Nenhuma palavra torpe saia da boca de vocês, mas apenas a que for útil para edificar os outros, conforme a necessidade, para que conceda graça aos que a ouvem.", reference: "Efésios 4:29", theme: "Comunicação", note: "Use suas palavras hoje para construir e animar!" },
+  { text: "Cantem e louvem de coração ao Senhor, dando sempre graças por tudo.", reference: "Efésios 5:19-20", theme: "Gratidão", note: "Um coração agradecido encontra música até nos dias comuns." },
+  { text: "Finalmente, fortaleçam-se no Senhor e no seu forte poder.", reference: "Efésios 6:10", theme: "Força", note: "Revista-se de força e disposição para viver este dia." },
+  { text: "A nossa pátria está nos céus, de onde também aguardamos um Salvador.", reference: "Filipenses 3:20", theme: "Esperança", note: "Mantenha a perspectiva elevada diante dos pequenos contratempos." },
+  { text: "Esquecendo-me das coisas que ficaram para trás e avançando para as que estão adiante, prossigo para o alvo.", reference: "Filipenses 3:13-14", theme: "Foco", note: "Deixe o ontem para trás e olhe com entusiasmo para o que vem." },
+  { text: "Habite ricamente em vocês a palavra de Cristo; ensinem e aconselhem-se uns aos outros com toda a sabedoria.", reference: "Colossenses 3:16", theme: "Sabedoria", note: "Compartilhe sabedoria e aprendizado com quem você ama." },
+  { text: "O seu falar seja sempre agradável e temperado com sal.", reference: "Colossenses 4:6", theme: "Gentileza", note: "Uma conversa gentil e sábia deixa o dia mais saboroso." },
+  { text: "Que o Senhor faça crescer e transbordar o amor que vocês têm uns para com os outros e para com todos.", reference: "1 Tessalonicenses 3:12", theme: "Amor", note: "Que o amor cresça e transborde na sua vida hoje!" },
+  { text: "Portanto, animem-se e edifiquem-se uns aos outros.", reference: "1 Tessalonicenses 5:11", theme: "Ânimo", note: "Incentive alguém hoje; uma palavra de apoio vale ouro." },
+  { text: "Alegrem-se sempre. Orem continuamente.", reference: "1 Tessalonicenses 5:16-17", theme: "Alegria", note: "Mantenha a alegria por perto e o coração conectado." },
+  { text: "Que o próprio Deus da paz os santifique inteiramente.", reference: "1 Tessalonicenses 5:23", theme: "Paz", note: "Desejo paz completa para sua mente, corpo e coração." },
+  { text: "Fiel é aquele que os chama, e ele o fará.", reference: "1 Tessalonicenses 5:24", theme: "Fidelidade", note: "Quem te chamou para esta jornada é fiel para cumprir." },
+  { text: "O Senhor é fiel; ele os fortalecerá e os guardará do Maligno.", reference: "2 Tessalonicenses 3:3", theme: "Proteção", note: "Siga o dia protegido e fortalecido." },
+  { text: "Que o próprio Senhor da paz dê a vocês a paz em todo o tempo e de todas as formas.", reference: "2 Tessalonicenses 3:16", theme: "Paz", note: "Paz em todos os momentos e de todas as maneiras para você!" },
+  { text: "A fé é a certeza daquilo que esperamos e a prova das coisas que não vemos.", reference: "Hebreus 11:1", theme: "Fé", note: "Acreditar é o primeiro passo para ver o bem acontecer." },
+  { text: "Corramos com perseverança a corrida que nos é proposta.", reference: "Hebreus 12:1", theme: "Perseverança", note: "Não desista da sua corrida; cada passo conta!" },
+
+  // 326 - 350
+  { text: "Tendo pois um grande sumo sacerdote... aproximemo-nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.", reference: "Hebreus 4:14-16", theme: "Graça", note: "Sempre que precisar de ajuda, aproxime-se com confiança." },
+  { text: "Nunca o deixarei, nunca o abandonarei.", reference: "Hebreus 13:5", theme: "Companhia", note: "Essa promessa garante que você nunca estará só." },
+  { text: "Podemos dizer com confiança: O Senhor é o meu ajudador, não temerei.", reference: "Hebreus 13:6", theme: "Coragem", note: "Com ajuda certa, você pode avançar sem medo." },
+  { text: "Jesus Cristo é o mesmo, ontem, hoje e para sempre.", reference: "Hebreus 13:8", theme: "Constância", note: "Em um mundo que muda rápido, há um amor que não muda nunca." },
+  { text: "Não se esqueçam da hospitalidade; foi praticando-a que, sem o saber, alguns acolheram anjos.", reference: "Hebreus 13:2", theme: "Acolhimento", note: "Receba as pessoas hoje com sorriso e hospitalidade." },
+  { text: "Não se esqueçam de fazer o bem e de repartir com os outros o que vocês têm.", reference: "Hebreus 13:16", theme: "Generosidade", note: "Dividir o bem multiplica a alegria." },
+  { text: "Meus irmãos, considerem motivo de grande alegria o fato de passarem por diversas provações, pois vocês sabem que a prova da sua fé produz perseverança.", reference: "Tiago 1:2-3", theme: "Crescimento", note: "Todo desafio superado deixa você mais forte e sábio." },
+  { text: "Sejam todos prontos para ouvir, tardios para falar e tardios para irar-se.", reference: "Tiago 1:19", theme: "Sabedoria", note: "Ouvir com atenção é um dos maiores gestos de carinho." },
+  { text: "A sabedoria que vem do alto é antes de tudo pura; depois, pacífica, amável, compreensiva, cheia de misericórdia e de bons frutos.", reference: "Tiago 3:17", theme: "Sabedoria", note: "Que a sabedoria gentil e pacífica guie suas escolhas hoje." },
+  { text: "Os que promovem a paz semeiam em paz uma colheita de justiça.", reference: "Tiago 3:18", theme: "Paz", note: "Plante paz hoje para colher dias tranquilos." },
+  { text: "Aproximem-se de Deus, e ele se aproximará de vocês.", reference: "Tiago 4:8", theme: "Proximidade", note: "Um passo sincero aproxima você da paz." },
+  { text: "Humilhem-se diante do Senhor, e ele os exaltará.", reference: "Tiago 4:10", theme: "Humildade", note: "A simplicidade de coração sempre é honrada." },
+  { text: "A oração feita por um justo pode muito em seus efeitos.", reference: "Tiago 5:16", theme: "Oração", note: "Reserve um minutinho hoje para fazer uma boa oração." },
+  { text: "Vocês não o viram, mas o amam; e mesmo sem vê-lo agora, creem nele e exultam com alegria indizível e gloriosa.", reference: "1 Pedro 1:8", theme: "Alegria", note: "Há uma alegria profunda que ilumina a alma por dentro." },
+  { text: "Acima de tudo, amem-se sinceramente uns aos outros, porque o amor perdoa muitíssimos pecados.", reference: "1 Pedro 4:8", theme: "Amor", note: "O amor sincero e o perdão deixam o coração em paz." },
+  { text: "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus.", reference: "1 Pedro 4:10", theme: "Talentos", note: "Use hoje os seus talentos para fazer a diferença." },
+  { text: "Sejam todos unidos no pensamento, compassivos, amem-se como irmãos, sejam misericordiosos e humildes.", reference: "1 Pedro 3:8", theme: "Empatia", note: "Compaixão e humildade tornam qualquer encontro especial." },
+  { text: "Quem quiser amar a vida e ver dias felizes, guarde a sua língua do mal.", reference: "1 Pedro 3:10", theme: "Felicidade", note: "Falar coisas boas atrai dias felizes!" },
+  { text: "Busquem a paz e empenhem-se por alcançá-la.", reference: "1 Pedro 3:11", theme: "Paz", note: "Vale a pena escolher a paz todos os dias." },
+  { text: "A graça e a paz lhes sejam multiplicadas.", reference: "2 Pedro 1:2", theme: "Bênção", note: "Que graça e paz se multipliquem na sua semana!" },
+  { text: "Cresçam na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo.", reference: "2 Pedro 3:18", theme: "Crescimento", note: "Cada dia traz uma chance de aprender e crescer." },
+  { text: "Vejam como é grande o amor que o Pai nos concedeu: sermos chamados filhos de Deus, o que de fato somos!", reference: "1 João 3:1", theme: "Identidade", note: "Você é amado como filho; lembre-se do seu valor!" },
+  { text: "Não amemos de palavra nem de boca, mas em ação e em verdade.", reference: "1 João 3:18", theme: "Atitude", note: "Mostre carinho com pequenas atitudes concretas hoje." },
+  { text: "Amados, amemo-nos uns aos outros, pois o amor procede de Deus.", reference: "1 João 4:7", theme: "Amor", note: "O amor é a fonte de tudo o que há de mais bonito na vida." },
+  { text: "No amor não há medo; antes, o perfeito amor lança fora o medo.", reference: "1 João 4:18", theme: "Coragem", note: "Quando o amor entra no coração, o medo vai embora." },
+
+  // 351 - 365
+  { text: "Nós amamos porque ele nos amou primeiro.", reference: "1 João 4:19", theme: "Amor", note: "Você já foi amado primeiro; agora é só transbordar!" },
+  { text: "Esta é a confiança que temos ao nos aproximarmos de Deus: se pedirmos alguma coisa de acordo com a sua vontade, ele nos ouve.", reference: "1 João 5:14", theme: "Confiança", note: "Fale com Deus hoje sabendo que você é ouvido." },
+  { text: "Misericórdia, paz e amor lhes sejam multiplicados!", reference: "Judas 1:2", theme: "Bênção", note: "Um trio perfeito para acompanhar o seu dia: misericórdia, paz e amor." },
+  { text: "Amado, oro para que você tenha boa saúde e tudo lhe corra bem, assim como vai bem a sua alma.", reference: "3 João 1:2", theme: "Bem-estar", note: "Saúde, paz na alma e sucesso em tudo o que você fizer!" },
+  { text: "Não tenha medo! Eu sou o Primeiro e o Último.", reference: "Apocalipse 1:17", theme: "Segurança", note: "Do começo ao fim da caminhada, você está seguro." },
+  { text: "Eis que estou à porta e bato. Se alguém ouvir a minha voz e abrir a porta, entrarei e cearei com ele, e ele comigo.", reference: "Apocalipse 3:20", theme: "Amizade", note: "Abra a porta do coração para boas companhias e paz." },
+  { text: "Ele enxugará dos seus olhos toda lágrima.", reference: "Apocalipse 21:4", theme: "Consolo", note: "Há um futuro onde toda lágrima dará lugar ao sorriso." },
+  { text: "Eis que faço novas todas as coisas!", reference: "Apocalipse 21:5", theme: "Renovação", note: "Sempre é tempo de renovação e esperança." },
+  { text: "O Senhor, o seu Deus, vai adiante de vocês; ele nunca os deixará, nunca os abandonará.", reference: "Deuteronômio 31:8", theme: "Proteção", note: "Alguém já foi na frente preparando o seu caminho." },
+  { text: "Sejam fortes e corajosos. Não tenham medo nem fiquem apavorados.", reference: "Deuteronômio 31:6", theme: "Coragem", note: "Enfrente o dia de hoje com coragem e coração tranquilo." },
+  { text: "O Deus eterno é o seu refúgio, e para suster você estão os braços eternos.", reference: "Deuteronômio 33:27", theme: "Amparo", note: "Braços fortes sustentam você em qualquer momento." },
+  { text: "O Senhor abençoe você com o bem e a recompense ricamente.", reference: "Rute 2:12", theme: "Recompensa", note: "A bondade que você oferece sempre volta em forma de bênção." },
+  { text: "Até aqui nos ajudou o Senhor.", reference: "1 Samuel 7:12", theme: "Gratidão", note: "Olhe para trás com gratidão por tudo o que você já superou." },
+  { text: "Eu sei que o meu Redentor vive.", reference: "Jó 19:25", theme: "Esperança", note: "Mesmo nos dias difíceis, a esperança viva nunca morre." },
+  { text: "O Senhor abençoou o final da vida de Jó mais do que o princípio.", reference: "Jó 42:12", theme: "Recomeço", note: "Os melhores capítulos da sua história ainda podem estar por vir!" }
 ];
