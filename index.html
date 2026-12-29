@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF8E7">
+  <meta name="description" content="Seu versículo do dia: uma palavra de esperança, fé e alegria para iluminar o seu dia.">
+
+  <!-- Open Graph para compartilhamento -->
+  <meta property="og:title" content="Versículo do Dia ✨">
+  <meta property="og:description" content="Uma palavra especial de esperança, motivação e paz para o seu dia.">
+  <meta property="og:type" content="website">
+
+  <title>Versículo do Dia ✨</title>
+
+  <!-- Favicon SVG inline (sem requisições extras) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='16' fill='%23F59E0B'/%3E%3Cg stroke='%23F59E0B' stroke-width='4' stroke-linecap='round'%3E%3Cline x1='32' y1='6' x2='32' y2='12'/%3E%3Cline x1='32' y1='52' x2='32' y2='58'/%3E%3Cline x1='6' y1='32' x2='12' y2='32'/%3E%3Cline x1='52' y1='32' x2='58' y2='32'/%3E%3Cline x1='13.6' y1='13.6' x2='17.8' y2='17.8'/%3E%3Cline x1='46.2' y1='46.2' x2='50.4' y2='50.4'/%3E%3Cline x1='50.4' y1='13.6' x2='46.2' y2='17.8'/%3E%3Cline x1='17.8' y1='46.2' x2='13.6' y2='50.4'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Google Fonts com fallback rápido -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Fundo decorativo suave -->
+  <div class="bg-decoration" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <main class="app-container">
+    <!-- Cabeçalho amigável -->
+    <header class="top-header">
+      <div class="greeting-pill" id="greeting-pill">
+        <span class="greeting-icon" id="greeting-icon" aria-hidden="true">☀️</span>
+        <span id="greeting-text">Bom dia!</span>
+      </div>
+      <p class="current-date" id="current-date">Carregando data...</p>
+    </header>
+
+    <!-- Card Principal do Versículo -->
+    <section class="verse-card" aria-labelledby="verse-badge">
+      <div class="card-top-row">
+        <span class="verse-badge" id="verse-badge">Versículo do Dia</span>
+        <span class="theme-tag" id="theme-tag">Esperança</span>
+      </div>
+
+      <div class="sun-divider" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="10" fill="#FBBF24" fill-opacity="0.25" stroke="#F59E0B" stroke-width="2.2"/>
+          <path d="M24 6V10M24 38V42M6 24H10M38 24H42M11.27 11.27L14.1 14.1M33.9 33.9L36.73 36.73M36.73 11.27L33.9 14.1M14.1 33.9L11.27 36.73" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <blockquote class="verse-blockquote">
+        <p class="verse-text" id="verse-text">
+          Carregando uma palavra especial para você...
+        </p>
+        <footer class="verse-reference" id="verse-reference"></footer>
+      </blockquote>
+
+      <p class="verse-note" id="verse-note"></p>
+
+      <!-- Ações do Card -->
+      <div class="card-actions">
+        <button type="button" class="btn btn-primary" id="share-btn" aria-label="Compartilhar versículo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="18" cy="19" r="3"/>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+          </svg>
+          <span>Compartilhar</span>
+        </button>
+
+        <button type="button" class="btn btn-secondary" id="copy-btn" aria-label="Copiar versículo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span>Copiar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Navegação sutil para explorar ou voltar ao versículo de hoje -->
+    <div class="extra-actions">
+      <button type="button" class="btn-link" id="another-btn">
+        ✨ Ler outro versículo
+      </button>
+      <button type="button" class="btn-link hidden" id="today-btn">
+        📅 Voltar ao versículo de hoje
+      </button>
+    </div>
+
+    <footer class="app-footer">
+      <p>Que o seu dia seja leve, abençoado e cheio de esperança 💛</p>
+    </footer>
+  </main>
+
+  <!-- Toast de feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./verses.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
