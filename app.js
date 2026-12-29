@@ -156,6 +156,15 @@
     return lines;
   }
 
+  function loadImageSafe(src) {
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = src;
+    });
+  }
+
   /**
    * Gera uma imagem PNG 1080x1920 (9:16 - Stories/Status).
    * Todo o conteúdo principal (card, versículo, referência e mensagem) fica
@@ -170,6 +179,8 @@
         // Segue com fallback de fontes do sistema
       }
     }
+
+    const logoImg = await loadImageSafe("./logo-mgk.jpg");
 
     const W = 1080;
     const H = 1920;
@@ -211,11 +222,11 @@
     ctx.font = "600 28px Nunito, system-ui, -apple-system, sans-serif";
     ctx.fillText("Que o seu dia seja leve e abençoado", W / 2, 1640);
 
-    // Card principal estritamente dentro da zona segura central (y: 440..1480)
+    // Card principal estritamente dentro da zona segura central (y: 420..1500)
     const cardX = 80;
-    const cardY = 450;
+    const cardY = 430;
     const cardW = W - 160; // 920
-    const cardH = 1020; // termina em y = 1470 (seguro para 1:1 420..1500 e 4:5 285..1635)
+    const cardH = 980; // termina em y = 1410, deixando espaço para os créditos dentro da zona 1:1
 
     ctx.save();
     ctx.shadowColor = "rgba(180, 110, 20, 0.14)";
@@ -338,14 +349,52 @@
       noteY += noteLineH;
     }
 
+    // Créditos + Logo MGK Create 3D dentro da zona segura 1:1 (y: 1418..1492)
+    if (logoImg) {
+      const logoSize = 68;
+      const groupLeft = 175;
+      const logoY = 1422;
+
+      ctx.save();
+      drawRoundedRect(ctx, groupLeft, logoY, logoSize, logoSize, 16);
+      ctx.fillStyle = "#000000";
+      ctx.fill();
+      ctx.clip();
+      ctx.drawImage(logoImg, groupLeft + 4, logoY + 4, logoSize - 8, logoSize - 8);
+      ctx.restore();
+
+      const textX = groupLeft + logoSize + 20;
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#6B5B4B";
+      ctx.font = "700 23px Nunito, system-ui, -apple-system, sans-serif";
+      ctx.fillText("Oferecido por MGK Create 3D  •  @mgkcreate3d", textX, logoY + 22);
+
+      ctx.fillStyle = "#B45309";
+      ctx.font = "800 22px Nunito, system-ui, -apple-system, sans-serif";
+      ctx.fillText("Seus sonhos impressos em 3D ✨", textX, logoY + 52);
+    } else {
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#6B5B4B";
+      ctx.font = "700 24px Nunito, system-ui, -apple-system, sans-serif";
+      ctx.fillText("Oferecido por MGK Create 3D  •  Instagram: @mgkcreate3d", W / 2, 1446);
+
+      ctx.fillStyle = "#B45309";
+      ctx.font = "800 23px Nunito, system-ui, -apple-system, sans-serif";
+      ctx.fillText("Seus sonhos impressos em 3D ✨", W / 2, 1478);
+    }
+
     return new Promise((resolve, reject) => {
-      canvas.toBlob(
-        (blob) => {
-          if (blob) resolve(blob);
-          else reject(new Error("Falha ao gerar imagem"));
-        },
-        "image/png"
-      );
+      try {
+        canvas.toBlob(
+          (blob) => {
+            if (blob) resolve(blob);
+            else reject(new Error("Falha ao gerar imagem"));
+          },
+          "image/png"
+        );
+      } catch (err) {
+        reject(err);
+      }
     });
   }
 
